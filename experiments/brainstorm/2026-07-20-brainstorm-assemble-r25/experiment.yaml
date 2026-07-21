@@ -1,0 +1,22 @@
+id: "2026-07-20-brainstorm-assemble-r25"
+created_at: "2026-07-20T18:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+# Frozen as creative-prompts baseline v1 (2026-07-21)
+baseline: true
+baseline_id: "creative-prompts-baseline-v1"
+baseline_doc: "experiments/_meta/creative-prompts-baseline.md"
+slots_per_template: 8
+no_assemble_phrase: true
+style_list_r25:
+  - soft-pastel
+  - sosaku-hanga
+  - photogram
+  - tsuishu-carved-lacquer
+  - anaglyph-3d
+  - bone-china-transferware
+  - blind-letterpress-emboss
+  - chalk-pastel-black-paper
+templates_count: 8
+

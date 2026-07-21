@@ -1,0 +1,28 @@
+id: "2026-07-14-brainstorm-medium-fusion-r6"
+created_at: "2026-07-14T17:30:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-14-brainstorm-medium-fusion-r6"
+
+hypothesis: >
+  Sixth medium-fusion pack: unused media vs r1–r5; female JP anime IP;
+  East Asian aesthetic; canon likeness lock; bold cool clothing.
+
+primary_axis: "new-medium × female-east-asian-IP"
+person_policy: "famous-jp-anime-IP; female-majority; east-asian; likeness-lock"
+clothing_policy: "bold cool OK, non-sexualized, CJK-readable"
+
+medium_list_r6:
+  - plush-soft-toy-product-photo
+  - stained-glass-window-light-photo
+  - anaglyph-3d-red-cyan
+  - soft-serve-ice-cream-sculpture
+  - japanese-ema-wooden-plaque-photo
+  - perfume-bottle-refraction-product
+  - rooftop-laundry-line-photo
+  - bamboo-forest-path-photo
+
+templates_count: 8
+risk_flags:
+  - ip_trademark

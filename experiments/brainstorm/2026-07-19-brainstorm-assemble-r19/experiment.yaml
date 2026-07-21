@@ -1,0 +1,24 @@
+id: "2026-07-19-brainstorm-assemble-r19"
+created_at: "2026-07-19T11:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-19-brainstorm-assemble-r19"
+hypothesis: >
+  Same-IP 4-heroine sets; drop "X girls assemble~" phrase from prompts.
+  8/8 styles unused in r18 and not the r13–r17 recycler set.
+banned_this_pack:
+  - r18 eight (lego/bronze/thermal/pop/bauhaus/riso/cloisonne/dunhuang)
+  - gongbi/embroidery/hologram/tarot/papercut/ukiyo/haute/worm-eye
+style_list_r19:
+  - vhs-crt-still
+  - fashion-croquis-swatch
+  - architectural-axonometric
+  - double-exposure-illustration
+  - glass-reverse-painting
+  - expressionist-oil-impasto
+  - shadow-puppet-silhouette-animation
+  - celestial-star-chart-overlay
+no_assemble_phrase: true
+cast_rule: "one_franchise_per_template"
+templates_count: 8

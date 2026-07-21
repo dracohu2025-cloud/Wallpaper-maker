@@ -1,0 +1,15 @@
+id: "2026-07-16-brainstorm-stylized-r14"
+created_at: "2026-07-16T10:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-16-brainstorm-stylized-r14"
+hypothesis: >
+  Continue non-photoreal majority after r13; new style axes (Rinpa, pixel,
+  tarot, papercut, embroidery, cyber-anime still, sumi-e, hologram foil).
+  Whitelist female; rest r13-heavy faces.
+primary_axis: "non-photoreal style spectrum × whitelist female"
+photo_real_count: 0
+templates_count: 8
+risk_flags:
+  - ip_trademark

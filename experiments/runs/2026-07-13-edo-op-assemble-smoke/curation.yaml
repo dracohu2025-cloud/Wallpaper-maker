@@ -1,0 +1,64 @@
+experiment_id: "2026-07-13-edo-op-assemble-smoke"
+updated_at: "2026-07-13T17:08:00+08:00"
+notes: >
+  Lineage fixed 2026-07-13: filenames now match visual identity after
+  parallel-gen order bug. Draft scores still 0 — user may re-rank.
+
+assets:
+  - asset_id: "asset-edo-01"
+    path: "assets/edo-01-nami.jpg"
+    character: "Nami"
+    state: "favorite"
+    identity_verified: true
+    scores:
+      surprise: 0
+      share_desire: 0
+      series_potential: 0
+      publish_ready: 0
+    machine_notes: "identity OK (orange hair, citrus, navigator cues)"
+    human_notes: ""
+
+  - asset_id: "asset-edo-02"
+    path: "assets/edo-02-robin.jpg"
+    character: "Nico Robin"
+    state: "favorite"
+    identity_verified: true
+    scores:
+      surprise: 0
+      share_desire: 0
+      series_potential: 0
+      publish_ready: 0
+    machine_notes: "identity OK after rename; was wrongly under hancock filename"
+    human_notes: ""
+
+  - asset_id: "asset-edo-03"
+    path: "assets/edo-03-hancock.jpg"
+    character: "Boa Hancock"
+    state: "favorite"
+    identity_verified: true
+    scores:
+      surprise: 0
+      share_desire: 0
+      series_potential: 0
+      publish_ready: 0
+    machine_notes: "identity OK after rename; was wrongly under perona filename"
+    human_notes: ""
+
+  - asset_id: "asset-edo-04"
+    path: "assets/edo-04-perona.jpg"
+    character: "Perona"
+    state: "favorite"
+    identity_verified: true
+    scores:
+      surprise: 0
+      share_desire: 0
+      series_potential: 0
+      publish_ready: 0
+    machine_notes: "identity OK after rename; was wrongly under robin filename"
+    human_notes: ""
+
+selected_for_export:
+  - "asset-edo-01"
+  - "asset-edo-02"
+  - "asset-edo-03"
+  - "asset-edo-04"

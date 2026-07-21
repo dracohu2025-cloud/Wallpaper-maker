@@ -1,0 +1,40 @@
+id: "2026-07-14-brainstorm-medium-fusion-r2"
+created_at: "2026-07-14T12:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+
+hypothesis: >
+  Second medium-fusion pack with NEW physical/sensor media (not r1 media list),
+  female-majority famous JP anime IP, bold cool clothing — for ChatGPT GPT-Image-2.
+
+control: "multi"
+divergence: "exploratory-aggressive"
+primary_axis: "new imaging medium × female-IP"
+person_policy: "famous-jp-anime-IP; female-majority; male only if ultra-hot (0–1 optional)"
+clothing_policy: "bold cool OK, non-sexualized"
+
+anti_convergence_media:
+  - large-format-film
+  - wet-plate
+  - thermal-flir
+  - lego-photo
+  - classical-oil
+  - hologram-foil-pack
+  - bronze-statue
+  - silk-embroidery
+  - pure-anime-illustration-default
+
+medium_list_r2:
+  - polaroid-instant-stack
+  - cyanotype-blueprint
+  - porcelain-figurine-product-shot
+  - physical-neon-tube-install
+  - beach-sand-sculpture-photo
+  - aquarium-glass-reflection-photo
+  - vinyl-record-sleeve-photo
+  - soap-bubble-iridescent-macro
+
+templates_count: 8
+risk_flags:
+  - ip_trademark

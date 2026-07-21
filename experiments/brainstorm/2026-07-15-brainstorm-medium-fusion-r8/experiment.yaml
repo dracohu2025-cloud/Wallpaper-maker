@@ -1,0 +1,28 @@
+id: "2026-07-15-brainstorm-medium-fusion-r8"
+created_at: "2026-07-15T13:05:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-15-brainstorm-medium-fusion-r8"
+
+hypothesis: >
+  r8 medium pack: unused media; female JP anime IP; East Asian aesthetic;
+  canon likeness + female beauty block; bold cool clothing.
+
+primary_axis: "new-medium × female-east-asian-IP"
+person_policy: "famous-jp-anime-IP; female-majority; east-asian; likeness-lock; beauty-block"
+clothing_policy: "bold cool OK, non-sexualized, CJK-readable"
+
+medium_list_r8:
+  - photo-booth-4cut-strip
+  - transparent-umbrella-rain-photo
+  - jewelry-display-case-macro
+  - hotel-keycard-portrait-print
+  - vending-machine-night-glass
+  - rice-paper-andon-lantern
+  - airport-tarmac-window-seat
+  - fisheye-door-peephole
+
+templates_count: 8
+risk_flags:
+  - ip_trademark

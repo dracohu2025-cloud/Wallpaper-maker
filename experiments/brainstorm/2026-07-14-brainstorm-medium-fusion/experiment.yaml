@@ -1,0 +1,35 @@
+id: "2026-07-14-brainstorm-medium-fusion"
+created_at: "2026-07-14T10:15:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+
+hypothesis: >
+  Radical medium fusion (non-illustration-first) × famous JP anime IP creates
+  unexpected visual containers more likely to open new virality basins than
+  “anime illustration + new location” packs.
+
+control: "multi"
+divergence: "exploratory-aggressive"
+primary_axis: "imaging-medium / material craft"
+person_policy: "famous-japanese-anime-ip-any"
+clothing_policy: "bold cool OK, non-sexualized"
+
+anti_convergence:
+  - pure-anime-illustration-default
+  - all prior brainstorm illustration-heavy packs (r1 r2 bold-cool festival etc.)
+  - edo-print / haute-assemble / selfie / worm-eye
+
+medium_list:
+  - large-format-film-photoreal
+  - wet-plate-collodion
+  - thermal-flir
+  - lego-brick-photography
+  - classical-oil-painting
+  - holographic-foil-packaging
+  - bronze-museum-statue
+  - embroidery-textile-portrait
+
+templates_count: 8
+risk_flags:
+  - ip_trademark

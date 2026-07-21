@@ -1,0 +1,43 @@
+{
+  "experiment_id": "2026-07-13-naruto-girls-summer-explore",
+  "formula_id": "explore-soft-summer-cinematic",
+  "divergence": "exploratory",
+  "provider": "grok-imagine",
+  "aspect_ratio": "9:16",
+  "anti_convergence": [
+    "no_edo_ukiyo_e",
+    "no_haute_assemble_template",
+    "no_iphone_selfie",
+    "no_flag_sun"
+  ],
+  "items": [
+    {
+      "character": "Sakura Haruno",
+      "asset_path": "assets/01-sakura.jpg",
+      "prompt_path": "prompts/01-sakura.txt",
+      "identity_verified": true,
+      "notes": "pink hair green eyes; citrus garden; cool sleeveless summer"
+    },
+    {
+      "character": "Hinata Hyuga",
+      "asset_path": "assets/02-hinata.jpg",
+      "prompt_path": "prompts/02-hinata.txt",
+      "identity_verified": true,
+      "notes": "lavender hair; pier + sundress; basket hand-held"
+    },
+    {
+      "character": "Ino Yamanaka",
+      "asset_path": "assets/03-ino.jpg",
+      "prompt_path": "prompts/03-ino.txt",
+      "identity_verified": true,
+      "notes": "blonde; boardwalk; crop+shorts tasteful cool"
+    },
+    {
+      "character": "Temari",
+      "asset_path": "assets/04-temari.jpg",
+      "prompt_path": "prompts/04-temari.txt",
+      "identity_verified": true,
+      "notes": "four buns; fan hand-held; hillside summer"
+    }
+  ]
+}

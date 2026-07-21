@@ -1,0 +1,60 @@
+{
+  "experiment_id": "2026-07-13-edo-op-imagine-hq",
+  "provider": "grok-imagine",
+  "prompt_dialect": "imagine-hq-v1",
+  "aspect_ratio": "9:16",
+  "formula_id": "edo-ukiyo-e-assemble",
+  "created_at": "2026-07-13T17:26:00+08:00",
+  "generation_mode": "sequential_copy_immediate",
+  "compare_with": "2026-07-13-edo-op-assemble-smoke",
+  "items": [
+    {
+      "asset_id": "asset-hq-01",
+      "character": "Nami",
+      "prompt_path": "prompts/edo-01-nami.txt",
+      "asset_path": "assets/edo-01-nami.jpg",
+      "session_file": "5.jpg",
+      "tool": "image_gen",
+      "resolution": "720x1280",
+      "identity_verified": true,
+      "identity_cues": "orange hair, citrus kimono, map-compass fan, seigaiha waves",
+      "curation": "favorite"
+    },
+    {
+      "asset_id": "asset-hq-02",
+      "character": "Nico Robin",
+      "prompt_path": "prompts/edo-02-robin.txt",
+      "asset_path": "assets/edo-02-robin.jpg",
+      "session_file": "6.jpg",
+      "tool": "image_gen",
+      "resolution": "720x1280",
+      "identity_verified": true,
+      "identity_cues": "black hair, teal eyes, purple kimono, ancient scroll, orchid pins",
+      "curation": "favorite"
+    },
+    {
+      "asset_id": "asset-hq-03",
+      "character": "Boa Hancock",
+      "prompt_path": "prompts/edo-03-hancock.txt",
+      "asset_path": "assets/edo-03-hancock.jpg",
+      "session_file": "7.jpg",
+      "tool": "image_gen",
+      "resolution": "720x1280",
+      "identity_verified": true,
+      "identity_cues": "snake kanzashi, live snake, burgundy peony kimono, gold scale fan",
+      "curation": "favorite"
+    },
+    {
+      "asset_id": "asset-hq-04",
+      "character": "Perona",
+      "prompt_path": "prompts/edo-04-perona.txt",
+      "asset_path": "assets/edo-04-perona.jpg",
+      "session_file": "8.jpg",
+      "tool": "image_gen",
+      "resolution": "720x1280",
+      "identity_verified": true,
+      "identity_cues": "pink twin-tails, ghosts, black-pink parasol, striped kimono",
+      "curation": "favorite"
+    }
+  ]
+}

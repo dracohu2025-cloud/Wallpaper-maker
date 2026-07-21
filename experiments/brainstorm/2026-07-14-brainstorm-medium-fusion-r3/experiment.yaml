@@ -1,0 +1,32 @@
+id: "2026-07-14-brainstorm-medium-fusion-r3"
+created_at: "2026-07-14T14:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+
+hypothesis: >
+  Third medium-fusion pack with NEW media (not r1/r2), female-majority famous JP
+  anime IP, East Asian aesthetic, bold cool clothing — for ChatGPT GPT-Image-2.
+
+primary_axis: "new-medium × female-east-asian-IP"
+person_policy: "famous-jp-anime-IP; female-majority; east-asian aesthetic; male 0 unless needed"
+clothing_policy: "bold cool OK, non-sexualized, CJK fashion-readable"
+
+anti_convergence_media_r1_r2:
+  - film-large / wet-plate / thermal / lego / oil / foil-pack / bronze / embroidery
+  - polaroid / cyanotype / porcelain / neon-tubes / sand / aquarium / vinyl / soap-bubble
+  - pure-anime-illustration-default
+
+medium_list_r3:
+  - tilt-shift-miniature-photo
+  - infrared-false-color-photo
+  - bjd-ball-jointed-doll-photo
+  - ice-sculpture-photo
+  - claw-machine-arcade-photo
+  - projector-beam-cinema-dust
+  - resin-pressed-flower-coaster
+  - disposable-camera-flash-harsh
+
+templates_count: 8
+risk_flags:
+  - ip_trademark

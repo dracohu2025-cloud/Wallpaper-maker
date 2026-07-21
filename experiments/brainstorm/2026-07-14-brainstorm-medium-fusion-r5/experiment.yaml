@@ -1,0 +1,29 @@
+id: "2026-07-14-brainstorm-medium-fusion-r5"
+created_at: "2026-07-14T17:20:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+
+hypothesis: >
+  Fifth medium-fusion pack with unused media; female-majority famous JP anime IP;
+  East Asian aesthetic; canon likeness lock on every person line; bold cool clothing.
+
+primary_axis: "new-medium × female-east-asian-IP × canon-likeness"
+person_policy: "famous-jp-anime-IP; female-majority; east-asian aesthetic; likeness lock required"
+clothing_policy: "bold cool OK, non-sexualized, CJK fashion-readable"
+
+anti_convergence_media: "r1–r4 lists (film, wet-plate, thermal, lego, oil, foil, bronze, embroidery, polaroid, cyanotype, porcelain, neon, sand, aquarium, vinyl, bubble, tilt-shift, infrared, bjd, ice, claw, projector, resin, disposable, cctv, mannequin, origami, snowglobe, graffiti, lightbox, crystalball, vhs-crt)"
+
+medium_list_r5:
+  - nendoroid-figma-desk-photo
+  - gachapon-capsule-photo
+  - double-exposure-film-sandwich
+  - wet-asphalt-puddle-reflection
+  - chalk-sidewalk-portrait-photo
+  - phone-lockscreen-physical-hand
+  - anamorphic-cinema-still
+  - fireworks-long-exposure-photo
+
+templates_count: 8
+risk_flags:
+  - ip_trademark

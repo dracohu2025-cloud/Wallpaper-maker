@@ -1,0 +1,43 @@
+id: "2026-07-18-brainstorm-assemble-r18"
+created_at: "2026-07-18T16:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-18-brainstorm-assemble-r18"
+
+hypothesis: >
+  Force style innovation: ban r13–r17 heavy recyclers (gongbi, silk embroidery,
+  hologram foil, tarot, papercut). Cap proven-adjacent (ukiyo/haute/worm-eye) at 0
+  this pack. 8/8 cold or new media. Same-IP assemble retained.
+
+banned_styles_this_pack:
+  - gongbi-ink
+  - silk-embroidery
+  - hologram-foil
+  - tarot-card
+  - papercut-shadowbox
+  - edo-ukiyo-e
+  - haute-couture-poster
+  - worm-eye-giant
+  - cyber-anime-still
+  - 16bit-pixel
+  - claymation
+  - sumi-e-splash
+  - rinpa-gold
+  - maki-e-lacquer
+  - ova-cel-90s
+
+style_list_r18_all_new:
+  - lego-brick-minifig-photo
+  - bronze-museum-statue
+  - thermal-flir-false-color
+  - pop-art-halftone-poster
+  - bauhaus-constructivist-poster
+  - risograph-print
+  - cloisonne-enamel-flat
+  - dunhuang-mural-mineral-pigment
+
+cast_rule: "one_franchise_per_template"
+templates_count: 8
+risk_flags:
+  - ip_trademark

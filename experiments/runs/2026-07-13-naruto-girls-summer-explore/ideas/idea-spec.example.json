@@ -1,0 +1,62 @@
+{
+  "id": "idea-arm-a-01",
+  "experiment_id": "2026-07-13-naruto-girls-summer-explore",
+  "arm_id": "arm-a",
+  "slot_id": "01",
+  "title": "ONE PIECE Nami — assemble slot",
+  "intent": "Familiar IP subject in locked visual container for swipe comparison",
+  "audience": ["anime fans", "AIGC prompt collectors"],
+  "emotion": ["recognition", "collection desire"],
+  "divergence": "conservative",
+  "support": "proven",
+  "genes": {
+    "subject": {
+      "name": "Nami",
+      "details": "Adult woman, ONE PIECE Nami, orange hair, clearly recognizable"
+    },
+    "world": {
+      "name": "poster-void",
+      "details": "Clean poster environment unless style requires setting"
+    },
+    "style": {
+      "name": "edo-ukiyo-e",
+      "details": "Edo woodblock print + Japanese classical painting + anime doujin illustration"
+    },
+    "composition": {
+      "name": "9:16-poster",
+      "details": "Vertical full or three-quarter poster; single subject centered"
+    },
+    "material_light": {
+      "name": "print-ink",
+      "details": "Ink, paper grain, soft print palette"
+    },
+    "container": {
+      "name": "four-image-assemble",
+      "details": "Independent poster; not collage"
+    }
+  },
+  "distribution_mechanics": {
+    "familiarity": {
+      "name": "one-piece",
+      "details": "Global shonen recognition"
+    },
+    "contrast": {
+      "name": "anime-in-edo-print",
+      "details": "Modern anime character in classical print container"
+    },
+    "series_mechanic": {
+      "name": "character-slot-assemble",
+      "details": "Swap character only across four images"
+    },
+    "participation_hook": {
+      "name": "open-prompt",
+      "details": "Short replaceable template in caption"
+    }
+  },
+  "constraints": [
+    "adult character only",
+    "single character",
+    "no collage grid",
+    "no watermark"
+  ]
+}

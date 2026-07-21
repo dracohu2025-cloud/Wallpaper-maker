@@ -1,0 +1,56 @@
+# Copy to experiments/YYYY-MM-DD-<slug>/experiment.yaml and fill in.
+
+id: "2026-07-13-example-slug"
+created_at: "2026-07-13T00:00:00+08:00"
+status: "draft" # draft | generating | curated | exported | measured
+
+hypothesis: >
+  If we change style from A to B while locking assemble mechanics,
+  then Views/Bookmarks will move because contrast(container) changes.
+
+formula_id: "edo-ukiyo-e-assemble" # or null if pure exploration
+parent_experiment: null
+parent_idea: null
+parent_asset: null
+
+provider: "grok-imagine"
+aspect_ratio: "9:16"
+images_per_arm: 4
+control: "single" # single | multi
+
+locked_genes:
+  composition:
+    name: "9:16 four independent posters"
+    details: "one adult character per image; vertical poster crop"
+  series_mechanic:
+    name: "character-slot-assemble"
+    details: "four slots; compare by swiping"
+  participation_hook:
+    name: "open-prompt-template"
+    details: "publish short template with {character}"
+
+varied_genes:
+  - style
+
+arms:
+  - id: "arm-a"
+    label: "baseline"
+    gene_overrides:
+      style:
+        name: "fashion-poster"
+        details: "semi-real anime haute couture magazine poster"
+    slots:
+      - { id: "01", character: "Nami", ip: "ONE PIECE", cues: "orange hair, navigator vibe" }
+      - { id: "02", character: "Nico Robin", ip: "ONE PIECE", cues: "black hair, calm archaeologist" }
+      - { id: "03", character: "Boa Hancock", ip: "ONE PIECE", cues: "long black hair, empress presence" }
+      - { id: "04", character: "Yamato", ip: "ONE PIECE", cues: "white hair, horned headpiece" }
+
+  # - id: "arm-b"
+  #   label: "treatment"
+  #   gene_overrides:
+  #     style:
+  #       name: "edo-ukiyo-e"
+  #       details: "Edo woodblock + Japanese classical painting + anime doujin"
+
+risk_flags: [] # ip_trademark | real_person | age_ambiguous | nsfw_risk
+notes: ""

@@ -1,0 +1,33 @@
+id: "2026-07-14-brainstorm-medium-fusion-r4"
+created_at: "2026-07-14T14:05:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+
+hypothesis: >
+  Fourth medium-fusion pack with media unused in r1–r3; female-majority famous JP
+  anime IP; East Asian aesthetic; bold cool clothing for CJK audience.
+
+primary_axis: "new-medium × female-east-asian-IP"
+person_policy: "famous-jp-anime-IP; female-majority; east-asian aesthetic"
+clothing_policy: "bold cool OK, non-sexualized, CJK fashion-readable"
+
+anti_convergence_media:
+  - r1: film/wet-plate/thermal/lego/oil/foil/bronze/embroidery
+  - r2: polaroid/cyanotype/porcelain/neon/sand/aquarium/vinyl/bubble
+  - r3: tilt-shift/infrared/bjd/ice/claw/projector/resin/disposable
+  - pure-anime-illustration-default
+
+medium_list_r4:
+  - cctv-security-night
+  - storefront-mannequin-window
+  - origami-paper-sculpture-photo
+  - snow-globe-souvenir-photo
+  - stencil-graffiti-wall-photo
+  - subway-light-box-ad-photo
+  - crystal-ball-fortune-reflection
+  - vhs-crt-tracking-photo
+
+templates_count: 8
+risk_flags:
+  - ip_trademark

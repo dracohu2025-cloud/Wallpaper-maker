@@ -1,0 +1,18 @@
+id: "2026-07-20-brainstorm-assemble-r24"
+created_at: "2026-07-20T14:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-20-brainstorm-assemble-r24"
+slots_per_template: 8
+no_assemble_phrase: true
+style_list_r24:
+  - egg-tempera
+  - mezzotint
+  - carbon-dust-drawing
+  - salt-print
+  - cross-stitch-sampler
+  - aquatint-etching
+  - led-matrix-lowres
+  - neon-glass-tube-sculpture
+templates_count: 8

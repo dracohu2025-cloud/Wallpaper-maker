@@ -1,0 +1,23 @@
+id: "2026-07-18-brainstorm-assemble-r16"
+created_at: "2026-07-18T10:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-18-brainstorm-assemble-r16"
+hypothesis: >
+  Same-IP assemble (hit grammar); rotate franchises away from r15 core six;
+  non-photoreal style spectrum.
+primary_axis: "same-IP-assemble × non-photoreal"
+cast_rule: "one_franchise_per_template"
+franchises:
+  - chainsaw_man
+  - frieren
+  - evangelion
+  - fate
+  - code_geass
+  - oshi_no_ko
+  - sword_art_online
+  - fullmetal_alchemist
+templates_count: 8
+risk_flags:
+  - ip_trademark

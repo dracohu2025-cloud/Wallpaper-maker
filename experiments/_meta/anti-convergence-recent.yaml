@@ -1,0 +1,152 @@
+# Styles / grammars recently used or proven-as-hits — brainstorm should diverge unless user asks album.
+updated_at: "2026-07-15"
+avoid_as_default:
+  - edo-ukiyo-e-assemble
+  - haute-couture-fashion-assemble
+  - iphone-selfie-series
+  - worm-eye-giant-poster
+  - soft-summer-cinematic-v1-inconsistent  # failed local Imagine pack
+  # recent medium packs (do not default-repeat next round)
+  - photo-booth-4cut
+  - transparent-umbrella-rain
+  - hotel-keycard
+  - vending-machine-night
+  - andon-lantern
+  - airport-window
+  - fisheye-peephole
+  - conveyor-sushi-belt
+  - arcade-cabinet-crt
+  - penlight-concert-sea
+  - car-wash-foam
+  - capsule-hotel
+  - strawberry-daifuku-macro
+  - botanical-greenhouse
+  - karaoke-booth
+  - laundromat-night
+  - observation-binoculars
+  - flower-shop-cooler
+  - taxi-backseat-rain
+  - bowling-neon
+  - skate-park-golden
+  - shinkansen-window
+  - department-escalator
+  - ferry-deck-night
+  - ramen-steam-counter
+  - ice-rink
+  - bookstore-ladder
+  - shrine-corridor
+  - helipad-night
+  - konbini-freezer
+  - bouldering-gym
+  - night-food-stall
+  - cable-car
+  - planetarium
+  - rooftop-cinema
+  - aquarium-tunnel
+  - rain-bus-stop
+  - ceramic-studio
+  - recording-booth
+  # r10–r12 photo-real skew — do not default entire packs to street photography
+  - street-photo-real-only-packs
+  - rinpa-gold
+  - pixel-rpg-16bit
+  - tarot-card-illust
+  - papercut-shadowbox
+  - silk-embroidery-illust
+  - cyber-anime-still
+  - sumi-e-splash
+  - hologram-foil-card
+  # r13–r17 style recyclers (hard rest after r18 innovation pack)
+  - gongbi-ink
+  - silk-embroidery-illust
+  - hologram-foil
+  - tarot-card-illust
+  - papercut-shadowbox
+  # r18 used — rest next pack
+  - lego-brick-minifig
+  - bronze-museum-statue
+  - thermal-flir
+  - pop-art-halftone
+  - bauhaus-poster
+  - risograph-print
+  - cloisonne-enamel
+  - dunhuang-mural
+  # r19
+  - vhs-crt-still
+  - fashion-croquis-swatch
+  - architectural-axonometric
+  - double-exposure-illustration
+  - glass-reverse-painting
+  - expressionist-oil-impasto
+  - shadow-puppet-silhouette-animation
+  - celestial-star-chart-overlay
+  # r20
+  - postage-stamp-engraving
+  - kintsugi-porcelain
+  - medical-xray-film
+  - cyanotype-blueprint-portrait
+  - manga-screentone-manuscript
+  - amber-fossil-inclusion
+  - byzantine-mosaic
+  - pcb-circuit-etch
+  # r21
+  - linocut-print
+  - batik-wax-resist
+  - topographic-contour-map
+  - shoji-screen-shadow
+  - ice-sculpture-still
+  - matchbox-label-print
+  - conte-crayon-drawing
+  - man-ray-solarization
+  # r22
+  - scratchboard
+  - drypoint-etching
+  - sugar-painting-tanghua
+  - shibori-indigo
+  - gobelin-tapestry
+  - infrared-false-color
+  - paper-marbling-ebru
+  - wire-sculpture-metal
+  # r23 (8-slot packs)
+  - fresco-peeling-wall
+  - silverpoint-drawing
+  - laser-cut-wood-veneer
+  - encaustic-wax-painting
+  - chinese-window-papercut-chuanghua
+  - weather-radar-composite
+  - sand-mandala
+  - collotype-print
+  # r24
+  - egg-tempera
+  - mezzotint
+  - carbon-dust-drawing
+  - salt-print
+  - cross-stitch-sampler
+  - aquatint-etching
+  - led-matrix-lowres
+  - neon-glass-tube-sculpture
+  # r25
+  - soft-pastel
+  - sosaku-hanga
+  - photogram
+  - tsuishu-carved-lacquer
+  - anaglyph-3d
+  - bone-china-transferware
+  - blind-letterpress-emboss
+  - chalk-pastel-black-paper
+notes: >
+  STYLE INNOVATION RULE (user 2026-07-18): each pack ≥4/8 styles unused in last 3 packs;
+  ban consecutive-pack recyclers (esp. embroidery/gongbi/hologram/tarot/papercut);
+  proven hits (ukiyo/haute/worm-eye) ≤2 per pack, not every pack.
+
+  User validated GPT-Image-2 + short Chinese templates.
+  Primary skill mode is prompt brainstorm packs for ChatGPT.
+  Person templates: franchise-pool.yaml whitelist only (方案 α, no 我英).
+  Female deep rotation within whitelist; rest overused faces.
+  ONE FRANCHISE PER PROMPT (4 slots same IP assemble) — do not mix 4 series.
+  STYLE BALANCE: hit formulas include non-photo (ukiyo-e, semi-real couture,
+  worm-eye). Default packs should be ≥50% non-photoreal; photo-real is optional
+  minority, not the whole pack. Avoid both (a) 8/8 laundry/ramen street photos
+  and (b) only cloning exact proven posts — vary container while keeping stylized DNA.
+  Required likeness lock + female beauty block.
+

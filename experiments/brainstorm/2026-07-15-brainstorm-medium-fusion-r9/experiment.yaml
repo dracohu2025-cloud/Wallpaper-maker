@@ -1,0 +1,38 @@
+id: "2026-07-15-brainstorm-medium-fusion-r9"
+created_at: "2026-07-15T16:30:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-15-brainstorm-medium-fusion-r9"
+
+hypothesis: >
+  r9: keep medium-first exploration, but hard-rotate female casts away from
+  r8 concentration (娜美/约尔/芙莉莲/星野爱/海梦/小樱/波奇/胡蝶忍). Any famous
+  JP anime heroine; ≤1 franchise per slot within each 4-slot template; no
+  name reused across the pack.
+
+primary_axis: "new-medium × diversified-famous-female-IP"
+person_policy: "famous-jp-anime-IP; female-only; wide franchise rotate; likeness-lock; beauty-block"
+clothing_policy: "bold cool OK, non-sexualized, CJK-readable"
+cast_policy: >
+  Zero reuse of overused_recently from recent-female-casts.yaml.
+  32 distinct names, 32 distinct franchises preferred (or at least unique
+  names; no franchise appears twice in one template).
+
+medium_list_r9:
+  - conveyor-sushi-belt-photo
+  - arcade-cabinet-crt-glow
+  - concert-penlight-sea
+  - auto-car-wash-foam
+  - capsule-hotel-bunk
+  - strawberry-daifuku-food-macro
+  - botanical-greenhouse-glass
+  - karaoke-booth-screen-glow
+
+anti_convergence_media:
+  - r7/r8 media (photo-booth, umbrella, keycard, vending, andon, airport, peephole, matchbox, night-bus…)
+  - default pure anime illustration
+
+templates_count: 8
+risk_flags:
+  - ip_trademark

@@ -1,0 +1,36 @@
+id: "2026-07-15-brainstorm-whitelist-r10"
+created_at: "2026-07-15T18:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-15-brainstorm-whitelist-r10"
+
+hypothesis: >
+  First pack under confirmed 方案 α whitelist (26 global majors, no 我英/宝可梦/niche).
+  Medium-first; female-only; deep cast rotation; rest overused faces
+  (娜美/约尔/芙莉莲/星野爱/小樱/胡蝶忍/三叶).
+
+primary_axis: "new-medium × whitelist-only female rotation"
+franchise_policy: "franchise-pool.yaml only"
+person_policy: "female; likeness-lock; beauty-block; east-asian preference"
+clothing_policy: "bold cool OK, non-sexualized, CJK-readable"
+
+medium_list_r10:
+  - laundromat-night-fluorescent
+  - observation-deck-coin-binoculars
+  - flower-shop-cooler-glass
+  - taxi-backseat-rain-city
+  - bowling-alley-neon-lanes
+  - skate-park-golden-hour
+  - shinkansen-window-motion
+  - department-store-escalator
+
+cast_rules:
+  - 32 distinct names
+  - 1 franchise per slot within each template
+  - no overused_recently faces
+  - no 我英
+
+templates_count: 8
+risk_flags:
+  - ip_trademark

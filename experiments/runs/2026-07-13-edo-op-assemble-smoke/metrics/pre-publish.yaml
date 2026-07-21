@@ -1,0 +1,5 @@
+experiment_id: "2026-07-13-edo-op-assemble-smoke"
+stage: "pre-publish"
+updated_at: "2026-07-13T17:02:00+08:00"
+scores_filled: false
+note: "Fill 1-5 scores in curation.yaml after visual review. Post-publish metrics go in post-24h.json."

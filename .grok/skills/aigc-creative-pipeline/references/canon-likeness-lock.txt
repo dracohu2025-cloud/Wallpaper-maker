@@ -1,0 +1,17 @@
+# Required sentence for every named anime-IP person template (GPT-Image-2)
+
+人物形象须与其在原作动漫中的形象高度一致，关键发型/发色/五官气质/标志特征清晰可辨，避免换成认不出的路人脸。
+
+# Required for female character slots (beauty / skin / eyes)
+
+女性角色细节：韩系女神感，高亮牛奶肌，detailed skin texture & pores & moles，眼睛大而清透。
+
+# English fallback (if packing bilingual)
+Keep the character's appearance highly consistent with their original anime design; hair, face, and signature traits must be clearly recognizable—not a generic face with only the name.
+Female beauty: Korean-goddess vibe, bright milky skin, detailed skin texture & pores & moles, large clear translucent eyes—without overriding canon hair/eye color.
+
+# Usage
+- Put likeness lock after character list / identity cues.
+- Put female beauty line for female-majority packs (default).
+- Still list 2–4 concrete cues per slot (e.g. 橙发、草帽、伤疤).
+- Medium experiments (photo, sculpture, thermal, etc.) must not erase recognizability.

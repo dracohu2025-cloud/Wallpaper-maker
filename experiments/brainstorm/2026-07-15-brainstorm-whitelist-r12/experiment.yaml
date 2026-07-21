@@ -1,0 +1,12 @@
+id: "2026-07-15-brainstorm-whitelist-r12"
+created_at: "2026-07-15T21:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-15-brainstorm-whitelist-r12"
+hypothesis: >
+  Whitelist-only r12; new media; rest r10+r11 faces; rest overused #1 faces.
+primary_axis: "new-medium × whitelist female rotation"
+templates_count: 8
+risk_flags:
+  - ip_trademark

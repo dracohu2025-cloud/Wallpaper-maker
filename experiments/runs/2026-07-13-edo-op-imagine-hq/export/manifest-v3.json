@@ -1,0 +1,32 @@
+{
+  "experiment_id": "2026-07-13-edo-op-imagine-hq",
+  "variant": "v3",
+  "created_at": "2026-07-13T18:18:00+08:00",
+  "method": "image_edit from v2 with systematic constraints",
+  "constraints": [
+    "no_red_sun_or_rising_sun_flag_symbolism",
+    "props_hand_or_hip_or_omit_never_chest_float"
+  ],
+  "items": [
+    {
+      "character": "Nami",
+      "asset_path": "assets/v3/edo-01-nami.jpg",
+      "qc": { "no_flag_sun": true, "prop_ok": true, "notes": "staff hand-held" }
+    },
+    {
+      "character": "Nico Robin",
+      "asset_path": "assets/v3/edo-02-robin.jpg",
+      "qc": { "no_flag_sun": true, "prop_ok": true, "notes": "chest scroll removed; clean coat" }
+    },
+    {
+      "character": "Boa Hancock",
+      "asset_path": "assets/v3/edo-03-hancock.jpg",
+      "qc": { "no_flag_sun": true, "prop_ok": true, "notes": "sun+rays removed; clouds/waves" }
+    },
+    {
+      "character": "Perona",
+      "asset_path": "assets/v3/edo-04-perona.jpg",
+      "qc": { "no_flag_sun": true, "prop_ok": true, "notes": "parasol held; no sun disc" }
+    }
+  ]
+}

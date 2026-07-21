@@ -1,0 +1,27 @@
+{
+  "id": "idea-edo-02",
+  "experiment_id": "2026-07-13-edo-op-assemble-smoke",
+  "arm_id": "edo",
+  "slot_id": "02",
+  "title": "Nico Robin — edo assemble",
+  "intent": "Familiar ONE PIECE subject in edo print container",
+  "audience": ["anime fans", "AIGC prompt collectors"],
+  "emotion": ["recognition", "collection desire"],
+  "divergence": "conservative",
+  "support": "proven",
+  "genes": {
+    "subject": { "name": "Nico Robin", "details": "Adult woman, ONE PIECE Nico Robin, long black hair, calm archaeologist elegance" },
+    "world": { "name": "edo-print-void", "details": "Classical print space with waves and cloud patterns" },
+    "style": { "name": "edo-ukiyo-e", "details": "Edo woodblock + Japanese classical painting + anime doujin illustration" },
+    "composition": { "name": "9:16-poster", "details": "Vertical three-quarter poster; single subject centered" },
+    "material_light": { "name": "print-ink", "details": "Ink, aged paper grain, soft print palette" },
+    "container": { "name": "four-image-assemble", "details": "Independent poster; not collage" }
+  },
+  "distribution_mechanics": {
+    "familiarity": { "name": "one-piece", "details": "Global shonen recognition" },
+    "contrast": { "name": "anime-in-edo-print", "details": "Modern anime character in classical print container" },
+    "series_mechanic": { "name": "character-slot-assemble", "details": "Swap character only across four images" },
+    "participation_hook": { "name": "open-prompt", "details": "Short replaceable template in caption" }
+  },
+  "constraints": ["adult character only", "single character", "no collage grid", "no watermark"]
+}

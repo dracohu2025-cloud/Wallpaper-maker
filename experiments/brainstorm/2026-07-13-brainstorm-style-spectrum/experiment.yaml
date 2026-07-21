@@ -1,0 +1,28 @@
+id: "2026-07-13-brainstorm-style-spectrum"
+created_at: "2026-07-13T20:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+
+hypothesis: >
+  A spectrum pack of 8 short GPT-Image-2 templates across style/IP/world/photoreal
+  axes increases creative surface area without collapsing to edo/fashion-hit grammar.
+
+control: "multi"
+divergence: "exploratory"
+primary_axis: "style-spectrum"
+secondary_axes: ["subject-type", "world", "photoreal-vs-fantasy"]
+
+anti_convergence:
+  - edo-ukiyo-e-assemble
+  - haute-couture-fashion-assemble
+  - iphone-selfie-closeup-series
+  - worm-eye-giant-poster
+
+locked_defaults:
+  aspect_ratio: "9:16"
+  output: "独立成图，不要拼接成宫格"
+  safety: "成年主体；非色情；禁止红日/旭日/国旗意象；道具手持或腰侧或省略"
+
+templates_count: 8
+notes: "User pastes into ChatGPT web with GPT-Image-2. No local generation required."

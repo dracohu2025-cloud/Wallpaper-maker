@@ -1,0 +1,29 @@
+experiment_id: "2026-07-13-naruto-girls-summer-explore"
+updated_at: "2026-07-13T18:52:00+08:00"
+notes: >
+  Exploratory arm for style diversity. Cool summer clothing, non-sexualized.
+  User should score publish_ready vs edo-hit grammar for divergence check.
+
+assets:
+  - path: assets/01-sakura.jpg
+    character: Sakura
+    state: neutral
+    identity_verified: true
+  - path: assets/02-hinata.jpg
+    character: Hinata
+    state: neutral
+    identity_verified: true
+  - path: assets/03-ino.jpg
+    character: Ino
+    state: neutral
+    identity_verified: true
+  - path: assets/04-temari.jpg
+    character: Temari
+    state: neutral
+    identity_verified: true
+
+selected_for_export:
+  - assets/01-sakura.jpg
+  - assets/02-hinata.jpg
+  - assets/03-ino.jpg
+  - assets/04-temari.jpg

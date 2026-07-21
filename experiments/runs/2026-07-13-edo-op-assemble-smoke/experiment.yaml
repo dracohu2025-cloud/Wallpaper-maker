@@ -1,0 +1,54 @@
+id: "2026-07-13-edo-op-assemble-smoke"
+created_at: "2026-07-13T17:00:00+08:00"
+status: "exported"
+
+hypothesis: >
+  Smoke-test the aigc-creative-pipeline end-to-end: edo-ukiyo-e assemble
+  formula + ONE PIECE four character slots + Grok Imagine 9:16 yields a
+  usable four-image set with full local lineage (not a virality claim).
+
+formula_id: "edo-ukiyo-e-assemble"
+parent_experiment: null
+parent_idea: null
+parent_asset: null
+
+provider: "grok-imagine"
+aspect_ratio: "9:16"
+images_per_arm: 4
+control: "single"
+
+locked_genes:
+  style:
+    name: "edo-ukiyo-e"
+    details: "Edo woodblock print + Japanese classical painting + anime doujin illustration"
+  composition:
+    name: "9:16 four independent posters"
+    details: "one adult character per image; vertical three-quarter poster crop"
+  series_mechanic:
+    name: "character-slot-assemble"
+    details: "four slots; compare by swiping"
+  participation_hook:
+    name: "open-prompt-template"
+    details: "publish short template with {character}"
+  material_light:
+    name: "print-ink"
+    details: "ink, aged paper grain, soft print palette, subtle gold accents"
+
+varied_genes:
+  - subject
+
+arms:
+  - id: "edo"
+    label: "edo-ukiyo-e-assemble"
+    gene_overrides: {}
+    slots:
+      - { id: "01", character: "Nami", ip: "ONE PIECE", cues: "orange hair, tangerine motif, navigator poise" }
+      - { id: "02", character: "Nico Robin", ip: "ONE PIECE", cues: "long black hair, calm archaeologist elegance" }
+      - { id: "03", character: "Boa Hancock", ip: "ONE PIECE", cues: "long black hair, empress presence, snake motif subtle" }
+      - { id: "04", character: "Perona", ip: "ONE PIECE", cues: "ghost princess vibe, pink-black gothic, playful smile" }
+
+risk_flags:
+  - ip_trademark
+notes: >
+  Pipeline smoke only. User owns any publish decision.
+  2026-07-13 lineage fix: parallel gen filenames remapped after visual identity audit.

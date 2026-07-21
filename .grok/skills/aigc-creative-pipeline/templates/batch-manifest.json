@@ -1,0 +1,21 @@
+{
+  "experiment_id": "2026-07-13-example-slug",
+  "provider": "grok-imagine",
+  "aspect_ratio": "9:16",
+  "created_at": "2026-07-13T00:00:00+08:00",
+  "items": [
+    {
+      "asset_id": "asset-arm-a-01",
+      "arm_id": "arm-a",
+      "slot_id": "01",
+      "idea_id": "idea-arm-a-01",
+      "prompt_path": "prompts/arm-a-01.txt",
+      "asset_path": "assets/arm-a-01.png",
+      "tool": "image_gen",
+      "parent_asset": null,
+      "status": "generated",
+      "machine_notes": "",
+      "curation": "neutral"
+    }
+  ]
+}

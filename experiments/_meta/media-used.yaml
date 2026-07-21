@@ -1,0 +1,76 @@
+# Rolling list of imaging media already explored in brainstorm packs.
+# New packs should prefer media NOT on this list (or new fusions).
+updated_at: "2026-07-15"
+
+used_media:
+  - large-format-film-photoreal
+  - wet-plate-collodion
+  - thermal-flir
+  - lego-brick-photography
+  - classical-oil-painting
+  - holographic-foil-packaging
+  - bronze-museum-statue
+  - silk-embroidery-macro
+  - polaroid-instant-stack
+  - cyanotype-blueprint
+  - porcelain-figurine-product-shot
+  - physical-neon-tube-install
+  - beach-sand-sculpture-photo
+  - aquarium-glass-reflection-photo
+  - vinyl-record-sleeve-photo
+  - soap-bubble-iridescent-macro
+  - tilt-shift-miniature-photo
+  - infrared-false-color-photo
+  - bjd-ball-jointed-doll-photo
+  - ice-sculpture-photo
+  - claw-machine-arcade-photo
+  - projector-beam-cinema-dust
+  - resin-pressed-flower-coaster
+  - disposable-camera-flash-harsh
+  - cctv-security-night
+  - storefront-mannequin-window
+  - origami-paper-sculpture-photo
+  - snow-globe-souvenir-photo
+  - stencil-graffiti-wall-photo
+  - subway-light-box-ad-photo
+  - crystal-ball-fortune-reflection
+  - vhs-crt-tracking-photo
+  - nendoroid-figma-desk-photo
+  - gachapon-capsule-photo
+  - double-exposure-film-sandwich
+  - wet-asphalt-puddle-reflection
+  - chalk-sidewalk-portrait-photo
+  - phone-lockscreen-physical-hand
+  - anamorphic-cinema-still
+  - fireworks-long-exposure-photo
+  - plush-soft-toy-product-photo
+  - stained-glass-window-light-photo
+  - anaglyph-3d-red-cyan
+  - soft-serve-ice-cream-sculpture
+  - japanese-ema-wooden-plaque-photo
+  - perfume-bottle-refraction-product
+  - rooftop-laundry-line-photo
+  - bamboo-forest-path-photo
+  - matchbox-miniature-label-photo
+  - train-window-condensation-finger-drawing
+  - convenience-store-microwave-meal-pack
+  - elevator-stainless-mirror-distortion
+  - balloon-parade-float-photo
+  - manga-kiosk-magazine-stack-photo
+  - night-bus-interior-fluorescence
+  - wire-mesh-fence-portrait-through
+  - photo-booth-4cut-strip
+  - transparent-umbrella-rain-photo
+  - jewelry-display-case-macro
+  - hotel-keycard-portrait-print
+  - vending-machine-night-glass
+  - rice-paper-andon-lantern
+  - airport-tarmac-window-seat
+  - fisheye-door-peephole
+
+avoid_as_default_grammars:
+  - edo-ukiyo-e-assemble
+  - haute-couture-fashion-assemble
+  - iphone-selfie-series
+  - worm-eye-giant-poster
+  - pure-anime-illustration-only-packs

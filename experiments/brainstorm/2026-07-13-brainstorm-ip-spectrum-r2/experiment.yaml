@@ -1,0 +1,32 @@
+id: "2026-07-13-brainstorm-ip-spectrum-r2"
+created_at: "2026-07-13T21:30:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+
+hypothesis: >
+  Round-2 spectrum pack with NEW style grammars and a wider Japanese anime IP pool
+  (not limited to big-three shonen), keeping person slots IP-first for GPT-Image-2.
+
+control: "multi"
+divergence: "exploratory"
+primary_axis: "style-spectrum-r2 × famous-JP-anime-IP"
+person_policy: "famous-japanese-anime-ip-any"
+
+anti_convergence:
+  - edo-ukiyo-e-assemble
+  - haute-couture-fashion-assemble
+  - iphone-selfie-series
+  - worm-eye-giant-poster
+  - pixel-rpg-r1
+  - watercolor-travel-r1
+  - cyber-rain-r1
+  - film-still-r1
+  - myth-mineral-r1
+  - claymation-r1
+  - stained-glass-r1
+  - mecha-hangar-r1
+
+templates_count: 8
+risk_flags:
+  - ip_trademark

@@ -1,0 +1,50 @@
+id: "2026-07-13-edo-op-imagine-hq"
+created_at: "2026-07-13T17:20:00+08:00"
+status: "exported"
+
+hypothesis: >
+  Imagine-native long art-direction prompts (materials, anatomy, identity cues,
+  series bible) produce edo-assemble quality competitive with GPT-Image-2
+  short Chinese keyword templates on the same formula and character slots.
+
+formula_id: "edo-ukiyo-e-assemble"
+parent_experiment: "2026-07-13-edo-op-assemble-smoke"
+compare_with: "2026-07-13-edo-op-assemble-smoke"
+parent_idea: null
+parent_asset: null
+
+provider: "grok-imagine"
+prompt_dialect: "imagine-hq-v1"
+aspect_ratio: "9:16"
+images_per_arm: 4
+control: "single"
+
+locked_genes:
+  style:
+    name: "edo-ukiyo-e-hq"
+    details: "museum-grade ukiyo-e woodblock + classical Japanese painting + refined anime illustration hybrid"
+  composition:
+    name: "9:16 three-quarter poster"
+    details: "vertical, single adult subject, full costume readable, elegant stance"
+  series_mechanic:
+    name: "character-slot-assemble"
+    details: "shared style bible; swap subject only"
+  participation_hook:
+    name: "open-prompt-template"
+    details: "export still uses short GPT-style template for audience"
+
+varied_genes:
+  - subject
+
+arms:
+  - id: "imagine-hq"
+    label: "Imagine HQ dialect v1"
+    slots:
+      - { id: "01", character: "Nami", ip: "ONE PIECE" }
+      - { id: "02", character: "Nico Robin", ip: "ONE PIECE" }
+      - { id: "03", character: "Boa Hancock", ip: "ONE PIECE" }
+      - { id: "04", character: "Perona", ip: "ONE PIECE" }
+
+risk_flags:
+  - ip_trademark
+notes: "Quality race vs historical GPT-Image-2 path; not a virality claim."

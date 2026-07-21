@@ -1,0 +1,42 @@
+experiment_id: "2026-07-13-edo-op-imagine-hq"
+updated_at: "2026-07-13T17:28:00+08:00"
+notes: >
+  Imagine-HQ v1 sequential run. Identity verified for all four.
+  Compare visually with experiments/2026-07-13-edo-op-assemble-smoke
+  (shorter Imagine prompts). User judges vs GPT-Image-2 bar.
+
+assets:
+  - asset_id: asset-hq-01
+    path: assets/edo-01-nami.jpg
+    character: Nami
+    state: favorite
+    identity_verified: true
+    scores: { surprise: 0, share_desire: 0, series_potential: 0, publish_ready: 0 }
+    machine_notes: "orange/citrus/waves/map fan — strong identity + print craft"
+  - asset_id: asset-hq-02
+    path: assets/edo-02-robin.jpg
+    character: Nico Robin
+    state: favorite
+    identity_verified: true
+    scores: { surprise: 0, share_desire: 0, series_potential: 0, publish_ready: 0 }
+    machine_notes: "scroll + purple glyph kimono + teal eyes"
+  - asset_id: asset-hq-03
+    path: assets/edo-03-hancock.jpg
+    character: Boa Hancock
+    state: favorite
+    identity_verified: true
+    scores: { surprise: 0, share_desire: 0, series_potential: 0, publish_ready: 0 }
+    machine_notes: "snake kanzashi + companion snake + peony kimono"
+  - asset_id: asset-hq-04
+    path: assets/edo-04-perona.jpg
+    character: Perona
+    state: favorite
+    identity_verified: true
+    scores: { surprise: 0, share_desire: 0, series_potential: 0, publish_ready: 0 }
+    machine_notes: "pink twins, ghosts, parasol, striped kimono"
+
+selected_for_export:
+  - asset-hq-01
+  - asset-hq-02
+  - asset-hq-03
+  - asset-hq-04

@@ -1,0 +1,71 @@
+id: "2026-07-13-naruto-girls-summer-explore"
+created_at: "2026-07-13T18:40:00+08:00"
+status: "exported"
+
+hypothesis: >
+  Deliberately diverge from proven hit grammars (edo ukiyo-e, haute fashion assemble,
+  selfie). Soft summer cinematic illustration + tasteful cool/light clothing may open
+  a new style cluster for NARUTO adult female assemble sets.
+
+formula_id: "explore-soft-summer-cinematic"
+parent_experiment: null
+divergence: "exploratory"
+support: "weak"
+provider: "grok-imagine"
+prompt_dialect: "imagine-explore-summer-v1"
+aspect_ratio: "9:16"
+images_per_arm: 4
+control: "single"
+
+# Explicit anti-convergence: do NOT use these hit containers
+avoid_styles:
+  - edo-ukiyo-e / woodblock / red-sun / kraft full-bleed print
+  - haute couture magazine assemble (A-stance wink finger-heart)
+  - iPhone selfie photoreal
+  - worm-eye giant UE5 poster
+  - stained-glass fashion (recent experiment)
+
+locked_genes:
+  series_mechanic:
+    name: "character-slot-assemble"
+    details: "four independent 9:16 posters, one adult woman each"
+  composition:
+    name: "9:16 summer outdoor three-quarter"
+    details: "breezy outdoor light, readable full outfit, soft depth of field"
+  participation_hook:
+    name: "open-prompt-template"
+    details: "short publishable template with {character}"
+  material_light:
+    name: "soft-summer-sun"
+    details: "clear warm daylight, gentle rim light, airy atmosphere — no flag sun emblem"
+
+varied_genes:
+  - subject
+  - style   # exploratory new style vs hits
+  - world
+
+arms:
+  - id: "summer"
+    label: "soft-summer-cinematic"
+    gene_overrides:
+      style:
+        name: "soft-summer-cinematic-illustration"
+        details: "modern premium anime illustration, soft filmic color grade, NOT woodblock/print"
+      world:
+        name: "high-summer-outdoors"
+        details: "coastal boardwalk / hillside breeze / citrus garden / lakeside — bright summer"
+    slots:
+      - { id: "01", character: "Sakura Haruno", ip: "NARUTO", cues: "pink hair, green eyes, adult" }
+      - { id: "02", character: "Hinata Hyuga", ip: "NARUTO", cues: "lavender hair, cream eyes, adult" }
+      - { id: "03", character: "Ino Yamanaka", ip: "NARUTO", cues: "long blonde hair, teal eyes, adult" }
+      - { id: "04", character: "Temari", ip: "NARUTO", cues: "blonde four buns, teal eyes, adult" }
+
+clothing_policy: >
+  Cool/light summer clothing encouraged: sleeveless, short sleeves, airy skirts,
+  light shorts with tasteful length, linen, open shirts, sundresses, breathable layers.
+  Non-sexualized: no lingerie framing, no explicit focus, elegant vacation casual.
+  Adult women only.
+
+risk_flags:
+  - ip_trademark
+notes: "Style exploration arm — intentionally off the hit attractor basin."

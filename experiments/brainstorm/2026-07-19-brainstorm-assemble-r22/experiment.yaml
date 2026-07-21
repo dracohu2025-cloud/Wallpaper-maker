@@ -1,0 +1,18 @@
+id: "2026-07-19-brainstorm-assemble-r22"
+created_at: "2026-07-19T20:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-19-brainstorm-assemble-r22"
+style_list_r22:
+  - scratchboard
+  - drypoint-etching
+  - sugar-painting-tanghua
+  - shibori-indigo
+  - gobelin-tapestry
+  - infrared-false-color
+  - paper-marbling-ebru
+  - wire-sculpture-metal
+no_assemble_phrase: true
+cast_rule: one_franchise_per_template
+templates_count: 8

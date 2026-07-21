@@ -1,0 +1,16 @@
+experiment_id: "2026-07-13-example-slug"
+updated_at: "2026-07-13T00:00:00+08:00"
+assets:
+  - asset_id: "asset-arm-a-01"
+    path: "assets/arm-a-01.png"
+    state: "neutral" # neutral | favorite | rejected
+    scores:
+      surprise: 0
+      share_desire: 0
+      series_potential: 0
+      publish_ready: 0
+    machine_notes: ""
+    human_notes: ""
+selected_for_export:
+  - "asset-arm-a-01"
+  # four favorites typically

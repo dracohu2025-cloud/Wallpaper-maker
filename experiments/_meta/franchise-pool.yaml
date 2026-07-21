@@ -1,0 +1,176 @@
+# Official franchise whitelist — GLOBAL major works only (方案 α, confirmed)
+# Priority: (1) globally famous work → (2) deep female rotation within work
+# Niche / kids-leaning / mid-tier otaku shows are OUT by default.
+updated_at: "2026-07-15"
+status: confirmed
+scheme: alpha-tight
+user_notes:
+  - 宝可梦、数码宝贝不进（太小朋友）
+  - 同意 draft 中默认排除名单
+  - 方案 α：S 全收（无宝可梦/数码）+ 精选 A；不含 B
+
+# ---------------------------------------------------------------------------
+# IN — whitelist (人物模板只从这些作品抽)
+# ---------------------------------------------------------------------------
+whitelist:
+
+  # --- S: 全球辨识度极高 ---
+  - id: one_piece
+    title_zh: 海贼王
+    title_en: ONE PIECE
+    tier: S
+  - id: naruto
+    title_zh: 火影忍者
+    title_en: NARUTO
+    tier: S
+  - id: bleach
+    title_zh: 死神
+    title_en: BLEACH
+    tier: S
+  - id: dragon_ball
+    title_zh: 龙珠
+    title_en: DRAGON BALL
+    tier: S
+  - id: demon_slayer
+    title_zh: 鬼灭之刃
+    title_en: Demon Slayer
+    tier: S
+  - id: jujutsu_kaisen
+    title_zh: 咒术回战
+    title_en: Jujutsu Kaisen
+    tier: S
+  - id: attack_on_titan
+    title_zh: 进击的巨人
+    title_en: Attack on Titan
+    tier: S
+  - id: death_note
+    title_zh: 死亡笔记
+    title_en: Death Note
+    tier: S
+  - id: fullmetal_alchemist
+    title_zh: 钢之炼金术师
+    title_en: Fullmetal Alchemist
+    tier: S
+  - id: evangelion
+    title_zh: 新世纪福音战士
+    title_en: Neon Genesis Evangelion
+    tier: S
+  - id: sailor_moon
+    title_zh: 美少女战士
+    title_en: Sailor Moon
+    tier: S
+
+  # --- A: 全球动漫受众极熟（α 精选）---
+  - id: spy_family
+    title_zh: 间谍过家家
+    title_en: Spy × Family
+    tier: A
+  - id: frieren
+    title_zh: 葬送的芙莉莲
+    title_en: Frieren
+    tier: A
+  - id: chainsaw_man
+    title_zh: 电锯人
+    title_en: Chainsaw Man
+    tier: A
+  - id: oshi_no_ko
+    title_zh: 我推的孩子
+    title_en: Oshi no Ko
+    tier: A
+  - id: sword_art_online
+    title_zh: 刀剑神域
+    title_en: Sword Art Online
+    tier: A
+  - id: one_punch_man
+    title_zh: 一拳超人
+    title_en: One Punch Man
+    tier: A
+  - id: hunter_x_hunter
+    title_zh: 全职猎人
+    title_en: Hunter × Hunter
+    tier: A
+  - id: jojo
+    title_zh: JOJO的奇妙冒险
+    title_en: JoJo's Bizarre Adventure
+    tier: A
+  - id: tokyo_ghoul
+    title_zh: 东京喰种
+    title_en: Tokyo Ghoul
+    tier: A
+  - id: code_geass
+    title_zh: 叛逆的鲁鲁修
+    title_en: Code Geass
+    tier: A
+  - id: fate
+    title_zh: Fate系列
+    title_en: Fate (SN / Zero / 主线向)
+    tier: A
+    note: 不默认铺开全部衍生；优先 SN / Zero / 高辨识从者女
+  - id: madoka_magica
+    title_zh: 魔法少女小圆
+    title_en: Puella Magi Madoka Magica
+    tier: A
+  - id: your_name
+    title_zh: 你的名字。
+    title_en: Your Name
+    tier: A
+    note: 新海诚代表；角色池小
+  - id: spirited_away
+    title_zh: 千与千寻
+    title_en: Spirited Away
+    tier: A
+    note: 吉卜力代表作入口；不整库吉卜力
+  - id: ghost_in_the_shell
+    title_zh: 攻壳机动队
+    title_en: Ghost in the Shell
+    tier: A
+
+# count: 11 S + 15 A = 26
+# removed: 我的英雄学院 (user: 辱华嫌疑风险，不进池)
+
+# ---------------------------------------------------------------------------
+# OUT — explicit excludes (do not use unless user names them)
+# ---------------------------------------------------------------------------
+blacklist_examples:
+  kids_leaning:
+    - 宝可梦
+    - 数码宝贝
+  niche_or_mid_otaku:
+    - 轻音少女
+    - 冰菓
+    - 凉宫春日的忧郁
+    - 化物语系列
+    - 路人女主的养成方法
+    - 吹响吧！上低音号
+    - 少女歌剧
+    - BanG Dream
+    - Love Live
+    - 工作细胞
+    - 魔法禁书目录 / 超电磁炮
+    - 灼眼的夏娜
+    - 命运石之门
+  scheme_b_not_in_alpha:
+    - Re:从零开始的异世界生活
+    - 五等分的新娘
+    - 孤独摇滚！
+    - 辉夜大小姐想让我告白
+    - 约定的梦幻岛
+    - 更衣人偶坠入爱河
+    - 莉可丽丝
+    - 无职转生
+    - 关于我转生变成史莱姆
+    - 银魂
+    - 名侦探柯南
+  other_not_in_alpha:
+    - 黑执事
+    - 星际牛仔
+    - 博人传（女角若用并入火影池，不单列作品）
+    - 我的英雄学院（用户裁定：辱华嫌疑风险，永不默认）
+
+rules:
+  person_templates: only_whitelist_franchises
+  female_rotation: deep_within_franchise_not_only_face_1
+  # Hit assemble: one prompt = one franchise
+  one_franchise_per_template: true
+  slots_per_template: 8  # default 8 images / 8 heroines (user 2026-07-20)
+  adult_presentation: required_when_age_sensitive

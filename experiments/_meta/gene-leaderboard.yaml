@@ -1,0 +1,49 @@
+# Updated by aigc-creative-pipeline after metrics ingest.
+# Cold-start priors from public @DracoVibeCoding high-view posts (~2026-07).
+
+updated_at: "2026-07-13"
+formulas:
+  - formula_id: "edo-ukiyo-e-assemble"
+    status: "proven"
+    n_posts: 1
+    median_views: 600000
+    median_likes: 2468
+    median_bookmarks: 771
+    notes: "Naruto Girls Edo print peak; album sequels strong"
+    posts: []
+
+  - formula_id: "assemble-fashion-poster"
+    status: "proven"
+    n_posts: 3
+    median_views: 329000
+    median_likes: 2141
+    median_bookmarks: 1000
+    notes: "May 31 BLEACH / OP / Naruto assemble wave"
+    posts: []
+
+  - formula_id: "worm-eye-giant-poster"
+    status: "promising"
+    n_posts: 1
+    median_views: 223000
+    median_likes: 755
+    median_bookmarks: 402
+    notes: "Sakura-class low-angle giant poster"
+    posts: []
+
+  - formula_id: "iphone-selfie-series"
+    status: "promising"
+    n_posts: 3
+    median_views: 109000
+    median_likes: 258
+    median_bookmarks: 135
+    notes: "High utility; series micro-edits"
+    posts: []
+
+  - formula_id: "emoji-expression-control"
+    status: "promising"
+    n_posts: 1
+    median_views: 77140
+    median_likes: 85
+    median_bookmarks: 83
+    notes: "High reach, low appreciation — method demo"
+    posts: []
