@@ -8,3 +8,15 @@
 .env
 .env.*
 .superpowers/
+
+# Local pixel samples (templates + yaml + DELIVERY stay tracked)
+experiments/**/generated/
+experiments/**/imagine-samples/
+experiments/**/imagine-samples-v2/
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/**/*.png
+!docs/**/*.jpg
+

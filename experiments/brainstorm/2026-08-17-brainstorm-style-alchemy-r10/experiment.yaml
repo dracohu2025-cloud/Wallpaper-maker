@@ -1,0 +1,29 @@
+id: "2026-08-17-brainstorm-style-alchemy-r10"
+created_at: "2026-08-17T12:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  Break static poster-stance default: each of 8 resident IPs gets an explicit
+  姿态 line (walk / lookback / lean / chin-up / hair-fix / prop-ready /
+  hand-on-hip / elegant sit). SFW slender long-leg figure via pose+light low
+  angle; ban erotic poses. Chinese craft stacks continue; no 同人插画.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 8
+axis: pose-diversity-sfw-figure
+ip_roster: resident_roster
+pose_types:
+  - walk-step
+  - lookback
+  - lean-column
+  - chin-up-gaze
+  - side-hair-fix
+  - prop-ready-stance
+  - hand-on-hip
+  - elegant-side-sit
+semi_realistic_optional: true
+no_doujin_label: true
+clothing: concrete_cuts_on_canon
+risk_flags: [ip_trademark]

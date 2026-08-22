@@ -1,0 +1,15 @@
+id: "2026-08-11-brainstorm-style-alchemy-r3"
+created_at: "2026-08-11T21:30:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  Dual-axis alchemy r3: new style fusions + new themes not in r1/r2.
+  Short stack, 8× major IP females, textless, 二次元 only.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 8
+risk_flags: [ip_trademark]
+avoid_franchises: [attack_on_titan, chainsaw_man]
+anti_convergence_vs: [style-alchemy-r1, style-alchemy-r2]

@@ -1,0 +1,29 @@
+id: "2026-07-22-brainstorm-semi-real-r9"
+created_at: "2026-07-22T16:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "semi-realistic-anime"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Second pack of the day. Keep daily-post ratio (4 main + 2 secondary + 2 explore) but
+  rotate ALL franchises away from r8 and use 8 brand-new media not in media-used.yaml
+  nor in r8. Main grain: OP lavender field / Naruto rooftop infinity pool / DS snowy
+  shrine / Bleach neon subway platform. Secondary: EVA ferris wheel night cabin / Madoka
+  jazz bar stage. Explore: FMA autumn ginkgo path / SAO drive-in rooftop cinema.
+  All canon costume + cooler + legs block. No AOT/CSM.
+slots_per_template: 8
+canon_costume: true
+cooler_canon_styling: true
+body_block: true
+include_x_captions: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+pack_mix:
+  main_grain: 4
+  secondary: 2
+  explore: 2
+new_media_count: 8
+rotated_from: "2026-07-22-brainstorm-semi-real-r8"
+source_analysis: "experiments/_meta/takeaways-log.md"
+templates_count: 8
+risk_flags: [ip_trademark]

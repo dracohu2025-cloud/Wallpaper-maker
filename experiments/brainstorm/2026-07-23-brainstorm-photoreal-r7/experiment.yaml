@@ -1,0 +1,42 @@
+id: brainstorm-photoreal-r7
+date: "2026-07-23"
+track: photoreal
+status: draft
+ratio: "9:16"
+style: photorealistic-candid-phone-photo
+template_count: 8
+slots_per_template: 8
+
+mix:
+  main_grain:
+    - dragon_ball
+    - evangelion
+    - fullmetal_alchemist
+    - spy_family
+  secondary_beauty:
+    - oshi_no_ko
+    - sword_art_online
+  explore:
+    - madoka_magica
+    - code_geass
+
+media:
+  - weekend-kitchen-cooking
+  - rooftop-night-beer-city-lights
+  - used-bookstore-browsing
+  - late-night-convenience-store-snack-aisle
+  - outdoor-street-food-stall-late-night
+  - rainy-bus-stop-waiting
+  - riverside-picnic-afternoon
+  - laundromat-waiting
+
+anti_convergence:
+  new_media_count: 8
+  overlap_with_media_used_yaml: 0
+  overlap_with_r6: 0
+
+upgrades_from_r6:
+  - east_asian_beauty_section_5_points
+  - camera_position_constraint_no_behind_no_upskirt
+  - expanded_negative_prompts_buttocks_western_face
+  - bold_canon_skin_exposure_principle

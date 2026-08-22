@@ -1,0 +1,38 @@
+id: "2026-07-23-brainstorm-semi-real-r10"
+created_at: "2026-07-23T10:23:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "semi-realistic-anime"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Third semi-real pack. Rotate all 8 IPs away from r8/r9. 8 brand-new media not in
+  media-used.yaml nor in r8/r9. Main grain: Dragon Ball desert highway starry night /
+  EVA observatory starry night / FMA bell tower golden hour / Tokyo Ghoul amusement
+  park neon night. Secondary: Oshi No Ko photo studio spotlight / Frieren aurora
+  snowfield. Explore: Hunter×Hunter Venice canal golden hour / JJK cyberpunk alley
+  rain. All canon costume + cooler styling + East Asian aesthetic (from photoreal r8
+  improvements) + clothing cut description principle (no 露X tags) + camera position
+  restrictions carried over from photoreal track.
+slots_per_template: 8
+canon_costume: true
+cooler_canon_styling: true
+east_asian_aesthetic: true
+clothing_cut_principle: true
+body_block: true
+include_x_captions: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+pack_mix:
+  main_grain: 4
+  secondary: 2
+  explore: 2
+new_media_count: 8
+rotated_from: "2026-07-22-brainstorm-semi-real-r9"
+source_analysis: "experiments/_meta/takeaways-log.md"
+improvements_carried_from: "2026-07-23-brainstorm-photoreal-r8"
+  - east_asian_aesthetic_detailed
+  - clothing_cut_principle
+  - no_expose_tags
+  - camera_angle_restrictions
+templates_count: 8
+risk_flags: [ip_trademark]

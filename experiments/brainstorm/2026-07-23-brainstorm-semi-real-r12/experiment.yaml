@@ -1,0 +1,31 @@
+id: "2026-07-23-brainstorm-semi-real-r12"
+created_at: "2026-07-23T15:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "semi-realistic-anime"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Fifth semi-real pack of the day. User requested another semi-real set. All 8 IPs
+  are rotated away from r11. 8 brand-new global-travel & fantasy media. Main grain:
+  DB Iceland Blue Lagoon / EVA Times Square rain / FMA Pamukkale / Madoka ruined
+  library moonlight. Secondary: SAO Paris Opera backstage / Oshi No Ko Dia de
+  Muertos street. Explore: Frieren pirate ship sunset / JJK Hobbiton hillside.
+  All canon costume + East Asian aesthetic + clothing cut principle + camera restrictions.
+slots_per_template: 8
+canon_costume: true
+cooler_canon_styling: true
+east_asian_aesthetic: true
+clothing_cut_principle: true
+body_block: true
+include_x_captions: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+pack_mix:
+  main_grain: 4
+  secondary: 2
+  explore: 2
+new_media_count: 8
+rotated_from: "2026-07-23-brainstorm-semi-real-r11"
+source_analysis: "experiments/_meta/takeaways-log.md"
+templates_count: 8
+risk_flags: [ip_trademark]

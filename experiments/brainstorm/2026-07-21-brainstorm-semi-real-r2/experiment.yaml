@@ -1,0 +1,17 @@
+id: "2026-07-21-brainstorm-semi-real-r2"
+created_at: "2026-07-21T22:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-21-brainstorm-semi-real-r2"
+track: "semi-realistic-anime"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Semi-real sweet spot (user confirmed). Canon costume+makeup, slim long legs,
+  8×8 same-IP, SFW. Magazine/cinematic light without full-photoreal drift.
+slots_per_template: 8
+canon_costume: true
+body_block: true
+no_assemble_phrase: true
+templates_count: 8
+risk_flags: [ip_trademark]

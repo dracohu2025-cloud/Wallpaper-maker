@@ -1,0 +1,21 @@
+id: "2026-08-17-brainstorm-style-alchemy-r12"
+created_at: "2026-08-17T20:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  r12: resident 8 + 姿态：random pick one gesture from {8 SFW options}
+  per template so each 8-image batch diversifies pose. Chinese craft,
+  半写实日漫 token, concrete clothing, no 同人插画 / 清凉 / 人物海报.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 8
+axis: gesture-pool-random-pick
+ip_roster: resident_roster
+style_token: 半写实日漫
+gesture_mode: random_pick_one_from_pool
+gestures_per_template: 8
+no_doujin_label: true
+clothing: concrete_cuts_on_canon
+risk_flags: [ip_trademark]

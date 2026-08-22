@@ -1,0 +1,30 @@
+id: "2026-07-21-brainstorm-semi-real-r6"
+created_at: "2026-07-21T25:15:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "semi-realistic-anime"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Back to S-tier 美型 IPs (vs r5 A-rotate) with brand-new scene media unused in r4/r5.
+  Semi-real + canon slightly cooler + slim long legs + 8×8. No AOT/CSM.
+slots_per_template: 8
+canon_costume: true
+cooler_canon_styling: true
+body_block: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+anti_convergence:
+  vs_r5_ips: [spy_family, oshi_no_ko, sword_art_online, madoka_magica, code_geass, evangelion, fullmetal_alchemist, dragon_ball]
+  vs_r4_styles: [magazine, watercolor-poster, night-editorial, cinematic, sunny-poster, stage, travel-dusk, luxury-lobby]
+  vs_r5_styles: [rain-window, vanity, aincrad, pastel-magic, blue-hour-capital, seaside, steampunk-street, rooftop-sunset]
+franchises:
+  - one_piece
+  - naruto
+  - bleach
+  - demon_slayer
+  - jujutsu_kaisen
+  - sailor_moon
+  - frieren
+  - fate
+templates_count: 8
+risk_flags: [ip_trademark]

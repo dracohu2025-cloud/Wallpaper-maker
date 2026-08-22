@@ -1,0 +1,32 @@
+id: "2026-07-23-brainstorm-semi-real-r11"
+created_at: "2026-07-23T14:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "semi-realistic-anime"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Fourth semi-real pack. User requested top-tier mainstream IPs (顶流日漫: OP, Naruto,
+  Bleach, Demon Slayer). All 8 IPs rotate back to classic S-tier/A-tier franchises
+  not used in r10. 8 brand-new media. Main grain: OP aquarium tunnel / Naruto Iceland
+  black sand beach / Bleach pedestrian bridge light trails / DS rainforest waterfall.
+  Secondary: Sailor Moon Morocco blue town / Fate abandoned carousel night.
+  Explore: Code Geass underground parking elevator / JoJo sakura railway crossing.
+  All canon costume + East Asian aesthetic + clothing cut principle + camera restrictions.
+slots_per_template: 8
+canon_costume: true
+cooler_canon_styling: true
+east_asian_aesthetic: true
+clothing_cut_principle: true
+body_block: true
+include_x_captions: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+pack_mix:
+  main_grain: 4
+  secondary: 2
+  explore: 2
+new_media_count: 8
+rotated_from: "2026-07-23-brainstorm-semi-real-r10"
+source_analysis: "experiments/_meta/takeaways-log.md"
+templates_count: 8
+risk_flags: [ip_trademark]

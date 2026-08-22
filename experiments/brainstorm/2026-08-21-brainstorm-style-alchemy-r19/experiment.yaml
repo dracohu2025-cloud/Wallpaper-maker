@@ -1,0 +1,23 @@
+id: "2026-08-21-brainstorm-style-alchemy-r19"
+created_at: "2026-08-21T18:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  r19: resident 11 full coverage; new themes/styles vs r18. Same-IP mixed
+  main-cast (≤10) except Sailor Moon = female_only. Demon Slayer includes
+  adult 祢豆子/香奈乎; JJK uses 冥冥 not 硝子. Gesture pools + 半写实日漫.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 11
+default_pack_slots: 11
+axis: resident-11-full-coverage
+gender_mode: mixed_within_franchise_except_sailor_moon_female_only
+gesture_mode: random_pick_one_from_pool
+style_token: 半写实日漫
+named_pool_max: 10
+anti_convergence_vs: "2026-08-21-brainstorm-style-alchemy-r18"
+no_doujin_label: true
+risk_flags: [ip_trademark]
+resident_adds_2026_08_20: [dandadan, one_punch_man, frieren]

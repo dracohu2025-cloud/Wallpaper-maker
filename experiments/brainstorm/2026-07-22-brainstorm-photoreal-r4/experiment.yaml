@@ -1,0 +1,19 @@
+id: "2026-07-22-brainstorm-photoreal-r4"
+created_at: "2026-07-22T21:30:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "photoreal-explore"
+subject_policy: "non-ip-beauty-first"
+hypothesis: >
+  Beauty-first photoreal: face (颜值) + figure (纤细大长腿) dominate; light and
+  place only support. No plot/clutter comedy. SFW adult East-Asian OC.
+priority_order:
+  - face_beauty
+  - body_proportion_long_legs
+  - flattering_light
+  - simple_signature_place
+images_per_template: 4
+templates_count: 8
+include_x_captions: true
+risk_flags: [oc, non-ip]

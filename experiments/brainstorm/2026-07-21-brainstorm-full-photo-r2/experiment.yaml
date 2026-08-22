@@ -1,0 +1,27 @@
+id: "2026-07-21-brainstorm-full-photo-r2"
+created_at: "2026-07-21T18:30:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-21-brainstorm-full-photo-r2"
+track: "photoreal-full"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Full photoreal r2 with mandatory slim long-leg body block; new photo variants
+  vs full-photo-r1; same-IP 8×8; bold cool SFW clothing.
+slots_per_template: 8
+body_block: "身材：纤细苗条，大长腿，比例修长，腰肢纤细。"
+no_assemble_phrase: true
+style_variants:
+  - leica-reportage
+  - hasselblad-square-crop-as-916
+  - overcast-soft-window
+  - night-city-neon-reflect
+  - poolside-daylight-sfw
+  - train-platform-commute
+  - museum-marble-hall
+  - rainy-glass-cafe
+templates_count: 8
+risk_flags:
+  - ip_trademark
+  - identity_drift

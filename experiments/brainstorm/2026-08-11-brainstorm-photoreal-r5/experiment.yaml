@@ -1,0 +1,25 @@
+id: "2026-08-11-brainstorm-photoreal-r5"
+created_at: "2026-08-11T12:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "photoreal-explore"
+subject_policy: "non-ip-beauty-first-anti-ai"
+hypothesis: >
+  User feedback: r2–r4 still read as AI. r5 hard-locks anti-AI realism dialect from
+  liyue (phone RAW/skin/micro-asymmetry), nanyuan (optical loss/imperfection), Adam
+  (phone 26mm/tilt/uneven light/no cinema) WHILE keeping face+body beauty primary.
+  No plot-comedy main; micro clutter only as realism texture.
+priority_order:
+  - anti_ai_imaging_dialect
+  - face_beauty_real_skin
+  - body_long_legs
+  - place_as_support
+images_per_template: 4
+templates_count: 8
+include_x_captions: true
+risk_flags: [oc, non-ip]
+techniques_from:
+  - research-liyue-ai-photoreal-prompts.md
+  - research-nanyuan0412-photoreal-prompts.md
+  - research-adam-photoreal-prompts.md

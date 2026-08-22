@@ -1,0 +1,21 @@
+id: "2026-08-19-brainstorm-style-alchemy-r14"
+created_at: "2026-08-19T12:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  r14: resident 8 + named key-cast pools + gesture pools.
+  Demon Slayer = boys main cast (炭治郎/善逸/伊之助/柱). Others = main
+  heroines. New themes vs r13. 半写实日漫. No peak-hit overuse.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 8
+axis: key-cast-named-pools
+ip_roster: resident_roster
+demon_slayer_policy: male_primary_key_cast
+gesture_mode: random_pick_one_from_pool
+style_token: 半写实日漫
+no_doujin_label: true
+clothing: concrete_cuts_on_canon
+risk_flags: [ip_trademark]

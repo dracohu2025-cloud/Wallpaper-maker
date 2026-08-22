@@ -1,0 +1,32 @@
+id: "2026-07-22-brainstorm-photoreal-r1"
+created_at: "2026-07-22T12:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "photoreal-explore"
+track_policy: "independent-from-semi-real"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  First independent photoreal/真人化 pack (no semi-real mix). Absorb liyue camera+skin
+  and nanyuan anti-studio/optical-loss + micro-expression, while hard-locking canon
+  costume + 8×8 beauty IPs. Goal: test recognition + like-rate vs semi-real main grain.
+slots_per_template: 8
+canon_costume: true
+cooler_canon_styling: true
+body_block: true
+include_x_captions: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+techniques_from:
+  - research-liyue-ai-photoreal-prompts.md
+  - research-nanyuan0412-photoreal-prompts.md
+franchises:
+  - one_piece
+  - naruto
+  - bleach
+  - demon_slayer
+  - jujutsu_kaisen
+  - sailor_moon
+  - frieren
+  - fate
+templates_count: 8
+risk_flags: [ip_trademark]

@@ -1,0 +1,42 @@
+id: brainstorm-photoreal-r8
+date: "2026-07-23"
+track: photoreal
+status: draft
+ratio: "9:16"
+style: photorealistic-candid-phone-photo
+template_count: 8
+slots_per_template: 8
+
+mix:
+  main_grain:
+    - one_piece
+    - naruto
+    - bleach
+    - demon_slayer
+  secondary_beauty:
+    - tokyo_ghoul
+    - hunter_x_hunter
+  explore:
+    - one_punch_man
+    - jojo
+
+media:
+  - weekend-supermarket-shopping
+  - late-night-rooftop-canned-coffee
+  - rainy-night-indie-cafe
+  - afternoon-park-bench
+  - evening-gym-workout
+  - street-gelato-italian-evening
+  - summer-public-pool
+  - onsen-ryokan-corridor
+
+anti_convergence:
+  new_media_count: 8
+  overlap_with_media_used_yaml: 0
+  overlap_with_r6_r7: 0
+
+key_principle_change:
+  - garment_cut_description_replaces_expose_X_tags
+  - faithful_to_original_costume_design
+  - form_fitting_described_as_fitting_not_exposed
+  - revealing_described_by_garment_terms_not_expose_labels

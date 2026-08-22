@@ -1,0 +1,25 @@
+id: "2026-08-22-brainstorm-style-alchemy-demonslayer-r1"
+created_at: "2026-08-22T12:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  Single-IP Demon Slayer creative prompt using expanded female pool
+  (堕姬/珠世/香奈乎/产屋敷彼方 + 祢豆子) with boys-primary mix, adult
+  re-presentation rules, gesture pool, 半写实日漫. Theme/style vs r18/r19 DS.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 2
+axis: demon-slayer-expanded-female-pool
+themes: [spider-mountain-fog-bridge, infinity-castle-folding-corridor]
+gender_mode: inosuke_only_male_plus_7_females
+gesture_mode: random_pick_one_from_pool
+style_token: 半写实日漫
+named_pool_max: 8
+pool_equals_slots: true  # 8人=8图
+anti_convergence_vs:
+  - "2026-08-21-brainstorm-style-alchemy-r19" # 游郭夜街
+  - "2026-08-21-brainstorm-style-alchemy-r18" # 蝶屋温室
+no_doujin_label: true
+risk_flags: [ip_trademark]

@@ -2,16 +2,24 @@
 
 人物形象须与其在原作动漫中的形象高度一致，关键发型/发色/五官气质/标志特征清晰可辨，避免换成认不出的路人脸。
 
-# Required for female character slots (beauty / skin / eyes)
+# Required: canon costume + makeup (critical for photoreal / semi-real)
+
+服装：以原作标志性服饰为基底（必须保留轮廓、主色与标志配件，妆容与经典造型一致，保证一眼可认出），在此基础上做稍微清凉的夏日写真化（可略短裙/露肩/轻薄面料，领口克制）；材质与光影可半写实/写真级；不要换成现代路人装；非色情、非擦边。
+
+# Required for female character slots (beauty / skin / eyes / body)
 
 女性角色细节：韩系女神感，高亮牛奶肌，detailed skin texture & pores & moles，眼睛大而清透。
+身材：纤细苗条，大长腿，比例修长，腰肢纤细。
 
 # English fallback (if packing bilingual)
 Keep the character's appearance highly consistent with their original anime design; hair, face, and signature traits must be clearly recognizable—not a generic face with only the name.
+Costume/makeup: keep signature canon outfit silhouette, colors, and accessories; photoreal materials OK but not generic modern streetwear that erases identity.
 Female beauty: Korean-goddess vibe, bright milky skin, detailed skin texture & pores & moles, large clear translucent eyes—without overriding canon hair/eye color.
+Body (hard): slim slender figure, long legs, elongated proportions, narrow waist—not stocky/chibi.
 
 # Usage
 - Put likeness lock after character list / identity cues.
-- Put female beauty line for female-majority packs (default).
-- Still list 2–4 concrete cues per slot (e.g. 橙发、草帽、伤疤).
+- Put canon costume line for all IP people (especially photoreal packs).
+- Put female beauty + body lines for female-majority packs (default).
+- Still list 2–4 concrete cues per slot including outfit (e.g. 橙发、草帽、导航员比基尼风经典装但覆盖稳妥、死霸装).
 - Medium experiments (photo, sculpture, thermal, etc.) must not erase recognizability.

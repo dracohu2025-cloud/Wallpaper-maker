@@ -1,6 +1,54 @@
 # Styles / grammars recently used or proven-as-hits — brainstorm should diverge unless user asks album.
-updated_at: "2026-07-15"
+updated_at: "2026-08-21"
 avoid_as_default:
+  # r19 themes — rest next pack
+  - alabasta-sand-city-sunset-gate
+  - wave-country-suspension-bridge-fog
+  - urahara-shop-rain-neon
+  - juban-street-after-rain-neon
+  - entertainment-district-vermillion-corridor
+  - tohsaka-rooftop-star-trails
+  - shibuya-crossing-dusk
+  - aincrad-top-floating-hall
+  - dandadan-ufo-crop-circle-night
+  - opm-hero-assoc-giant-window
+  - frieren-highland-onsen-inn
+  # r19 style tokens — rest next pack
+  - sand-gold-foil-inlay
+  - sumi-mist-ukiyo-bridge
+  - maki-e-neon-wet
+  - cotton-candy-mica-star
+  - vermillion-washi-lantern
+  - yongle-palace-star-trail
+  - nianhua-papercut-skyline
+  - yunjin-stained-glass-cloud
+  - polarizing-film-mineral-green
+  - rusted-metal-poster-blocks
+  - watercolor-wash-gongbi-lattice
+  # r18 themes — still rest
+  - sky-island-thunder-drum-bridge
+  - myobokuzan-cascade-stairs
+  - hueco-mundo-twin-moon-dunes
+  - crystal-palace-mirror-corridor
+  - butterfly-mansion-herb-greenhouse
+  - fuyuki-church-stained-glass
+  - shibuya-underground-dead-lights
+  - world-tree-spiral-observatory
+  - dandadan-abandoned-school-skybridge
+  - opm-ruins-hero-monument
+  - frieren-wheatfield-dusk-road
+  # r18 style tokens — still rest
+  - qinghua-wave-cloud
+  - han-portrait-stone-relief
+  - cizhou-black-ware
+  - mother-of-pearl-mirror
+  - rinpa-butterfly-suzhou-embroidery
+  - chaozhou-porcelain-mosaic
+  - silkscreen-fluorescent
+  - shu-brocade-etched-metal
+  - ryukyu-bingata-static-noise
+  - constructivist-chalk-outline
+  - impressionist-wheat-song-landscape
   - edo-ukiyo-e-assemble
   - haute-couture-fashion-assemble
   - iphone-selfie-series
@@ -134,10 +182,31 @@ avoid_as_default:
   - bone-china-transferware
   - blind-letterpress-emboss
   - chalk-pastel-black-paper
+  # semi-haute-r1 (photoreal track)
+  - semi-haute-magazine-cover
+  - semi-haute-runway-exit
+  - semi-haute-night-editorial
+  - semi-haute-resort
+  - semi-haute-redcarpet
+  - semi-haute-gallery
+  - semi-haute-lobby
+  - semi-haute-rooftop-golden
+  # full-photo-r1
+  - full-photo-85mm-studio
+  - full-photo-35mm-street
+  - full-photo-medium-format-film
+  - full-photo-cinematic-still
+  - full-photo-direct-flash
+  - full-photo-golden-hour
+  - full-photo-bw-fine-art
+  - full-photo-beauty-campaign
 notes: >
   STYLE INNOVATION RULE (user 2026-07-18): each pack ≥4/8 styles unused in last 3 packs;
   ban consecutive-pack recyclers (esp. embroidery/gongbi/hologram/tarot/papercut);
-  proven hits (ukiyo/haute/worm-eye) ≤2 per pack, not every pack.
+  proven hits (ukiyo/haute/worm-eye) ≤2 per pack when doing craft packs.
+  PHOTOREAL/SEMI TRACK: prefer semi-realistic anime (sweet spot). Full photo optional.
+  FEMALE BEAUTY IP FILTER: default-avoid 进击的巨人 / 电锯人 (and similar non-美型
+  female designs) unless user requests. Prefer 美型 IPs from franchise-pool prefer list.
 
   User validated GPT-Image-2 + short Chinese templates.
   Primary skill mode is prompt brainstorm packs for ChatGPT.

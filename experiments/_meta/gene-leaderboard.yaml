@@ -1,8 +1,29 @@
 # Updated by aigc-creative-pipeline after metrics ingest.
 # Cold-start priors from public @DracoVibeCoding high-view posts (~2026-07).
 
-updated_at: "2026-07-13"
+updated_at: "2026-07-21"
+daily_note_2026_07_21: >
+  Snapshot @DracoVibeCoding: OP semi-real magazine (legs caption) best likes;
+  Naruto watercolor hybrid poster best like-rate & bookmarks; full-photo BLEACH
+  high views low like-rate; CSM weakest; Demon Slayer cinematic solid mid.
+  See experiments/_meta/2026-07-21-daily-post-analysis.md
 formulas:
+  - formula_id: "semi-real-magazine-op-legs"
+    status: "promising"
+    n_posts: 2
+    median_views: 4300
+    median_likes: 28
+    notes: "2026-07-21 OP magazine; legs caption boosts like-rate"
+    posts: []
+
+  - formula_id: "semi-real-watercolor-poster-naruto"
+    status: "promising"
+    n_posts: 2
+    median_views: 2400
+    median_likes: 21
+    notes: "2026-07-21 best like/view & bookmarks among semi-real pack"
+    posts: []
+
   - formula_id: "edo-ukiyo-e-assemble"
     status: "proven"
     n_posts: 1

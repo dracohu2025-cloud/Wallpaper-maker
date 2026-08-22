@@ -1,0 +1,37 @@
+id: "2026-08-15-brainstorm-style-alchemy-r7"
+created_at: "2026-08-15T12:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  Account hits peak on Oriental craft fusion (水墨+北斋+浮世绘+极繁+宫廷剪纸 ~447k views).
+  r5/r6 drifted toward semi-real + modern glass/fluorescent; mid results.
+  r7 forces Chinese craft ingredients into every style stack (青绿/敦煌/景泰蓝/
+  皮影/朱砂/永乐宫/工笔/碑拓…), keeps CN×JP fusion on peak-like slots,
+  short skeleton, no 同人插画, concrete clothing, beauty IPs only.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 8
+axis: chinese-craft-heavy-alchemy
+semi_realistic_optional: true
+no_doujin_label: true
+clothing: concrete_cuts_on_canon
+risk_flags: [ip_trademark]
+avoid_franchises: [attack_on_titan, chainsaw_man, frieren, oshi_no_ko]
+chinese_media_pool:
+  - 国画水墨写意
+  - 工笔重彩
+  - 青绿山水
+  - 敦煌壁画
+  - 永乐宫壁画
+  - 宫廷剪纸
+  - 皮影剪影
+  - 景泰蓝掐丝
+  - 螺钿漆画
+  - 云锦织绣
+  - 泥金沥粉
+  - 朱砂重彩
+  - 金石碑拓
+  - 汉画像石
+  - 青花瓷釉光

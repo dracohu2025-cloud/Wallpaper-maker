@@ -1,13 +1,279 @@
 # Official franchise whitelist — GLOBAL major works only (方案 α, confirmed)
 # Priority: (1) globally famous work → (2) deep female rotation within work
 # Niche / kids-leaning / mid-tier otaku shows are OUT by default.
-updated_at: "2026-07-15"
+updated_at: "2026-08-20"
 status: confirmed
 scheme: alpha-tight
 user_notes:
   - 宝可梦、数码宝贝不进（太小朋友）
   - 同意 draft 中默认排除名单
   - 方案 α：S 全收（无宝可梦/数码）+ 精选 A；不含 B
+  - 2026-07-21：女角包优先「美型」IP；默认回避进击的巨人、电锯人等女性形象偏写实粗砺/非美型向作品
+  - 2026-08-15：炼金常驻锁定（见 resident_roster）
+  - 2026-08-19：同作男女混搭；优先主要关键角色；群像池可达 10 人
+  - 2026-08-20：常驻新增 胆大党 / 一拳超人 / 葬送的芙莉莲
+
+# ---------------------------------------------------------------------------
+# 主要关键角色优先（混搭主创；群像剧 named pool 可达 10 人）
+# random pick one from {…}；少出路人级配角
+# ---------------------------------------------------------------------------
+key_cast_priority:
+  max_names_in_pool: 10  # 核心角色多的群像剧可写满 10；少人剧按主创写够即可
+  rule: >
+    每组主要呈现主要角色；同作男女混搭；优先主创/主线高辨识。
+    服装按性别分支（女：短袖露肩短裙短裤轻薄+苗条长腿；男：原作装挺拔修长，勿套女角话术）。
+  demon_slayer:
+    # user 2026-08-20…22: 女池扩编 + 忍/蜜璃核心
+    # user 2026-08-22c: 8图帖默认 8人池——男仅伊之助，其余7女（一人一张）
+    gender_default: girls_majority_inosuke_only_male
+    note: >
+      **8张独立图默认 named pool = 8人（一人一张）**：男只留嘴平伊之助；
+      女7 = 胡蝶忍/甘露寺蜜璃（核心）+祢豆子/香奈乎/珠世/堕姬/产屋敷彼方。
+      勿再写12人抽8张。祢豆子/香奈乎/彼方须成年再演绎；堕姬用成人艺妓态。
+      若用户点名要炭治郎/柱男混搭，再临时加男、相应减女或改张数。
+    male_in_default_8:
+      - 嘴平伊之助  # 默认唯一男角（user 2026-08-22c）
+    male_primary:  # 仅用户点名 boys 混搭时用
+      - 灶门炭治郎
+      - 我妻善逸
+      - 嘴平伊之助
+      - 富冈义勇
+      - 炼狱杏寿郎
+      - 宇髄天元
+      - 不死川实弥
+      - 时透无一郎
+    female_core_do_not_drop:
+      - 胡蝶忍
+      - 甘露寺蜜璃
+    female_in_mix:
+      - 胡蝶忍
+      - 甘露寺蜜璃
+      - 灶门祢豆子
+      - 栗花落香奈乎
+      - 珠世
+      - 堕姬
+      - 产屋敷彼方
+    pool_example_default_8:  # = slots_per_template；一人一张
+      - 嘴平伊之助
+      - 胡蝶忍
+      - 甘露寺蜜璃
+      - 灶门祢豆子
+      - 栗花落香奈乎
+      - 珠世
+      - 堕姬
+      - 产屋敷彼方
+  one_piece:
+    note: 群像强；池可至 10；男略多亦可
+    pool_example:  # ≤10
+      - 蒙奇·D·路飞
+      - 罗罗诺亚·索隆
+      - 山治
+      - 特拉法尔加·罗
+      - 波特卡斯·D·艾斯
+      - 娜美
+      - 妮可·罗宾
+      - 波雅·汉库克
+      - 佩罗娜
+      - 大和
+  naruto:
+    note: 混池主创
+    pool_example:
+      - 漩涡鸣人
+      - 宇智波佐助
+      - 旗木卡卡西
+      - 宇智波鼬
+      - 春野樱
+      - 日向雏田
+      - 纲手
+      - 小南
+      - 照美冥
+      - 我爱罗
+  bleach:
+    note: 混池主创
+    pool_example:
+      - 黑崎一护
+      - 朽木白哉
+      - 更木剑八
+      - 浦原喜助
+      - 朽木露琪亚
+      - 井上织姬
+      - 四枫院夜一
+      - 松本乱菊
+      - 碎蜂
+      - 蓝染惣右介
+  jujutsu_kaisen:
+    # user 2026-08-20: 女槽用冥冥，不用家入硝子
+    note: 男虎杖/伏黑/五条/夏油；女钉崎/真希/冥冥/歌姬等 — **禁用家入硝子**
+    pool_example:
+      - 虎杖悠仁
+      - 伏黑惠
+      - 五条悟
+      - 夏油杰
+      - 钉崎野蔷薇
+      - 禅院真希
+      - 冥冥
+      - 庵歌姬
+      - 星绮罗罗
+      - 乙骨忧太
+    female_prefer:
+      - 钉崎野蔷薇
+      - 禅院真希
+      - 冥冥
+      - 庵歌姬
+      - 星绮罗罗
+    female_exclude:
+      - 家入硝子
+  sailor_moon:
+    # user 2026-08-21: 全女性角色；不要混地场卫等男角
+    gender_default: female_only
+    note: **全女池**；内/外战士主创；小小兔等幼态须成年再演绎或轮空
+    pool_example:  # ≤10，全女
+      - 月野兔
+      - 水野亚美
+      - 火野丽
+      - 木野真琴
+      - 爱野美奈子
+      - 天王遥
+      - 海王满
+      - 土萌萤
+      - 小小兔  # 须明确成年再演绎，否则轮空
+      - 希蕾妮蒂 / 其他高辨识成年女战士（按需）
+  fate:
+    note: 待定是否移出常驻；混池优先 SN/Zero 高辨识
+    pool_example:
+      - 阿尔托莉雅·Pendragon（Saber）
+      - 远坂凛
+      - 间桐樱
+      - 吉尔伽美什
+      - 卫宫士郎
+      - 卫宫切嗣
+      - Rider（美杜莎）
+      - 斯卡哈
+      - 贞德
+      - 玛修
+  sword_art_online:
+    note: 待定是否移出常驻；混池桐人+女主线
+    pool_example:
+      - 桐谷和人 / 桐人
+      - 结城明日奈 / 亚丝娜
+      - 桐谷直叶 / 莉法
+      - 朝田诗乃 / 诗乃
+      - 结城明日奈外高辨识（西莉卡等次级慎凑）
+      - 尤吉欧
+      - 爱丽丝·滋贝鲁库
+  dandadan:
+    # user 2026-08-20 入常驻；男女双强；群像可扩至 10
+    note: 每包必含；主创优先；明确成年呈现
+    pool_example:  # ≤10
+      - 高仓健 / 阿健
+      - 绫濑桃
+      - 星子
+      - 忌堂太郎
+      - 白鸟爱罗
+      - 邪视
+      - 高速婆婆
+      - 金 / Vamola（成年再演绎）
+      - 坂田金太
+      - 涡津麒麟
+  one_punch_man:
+    # user 2026-08-20 入常驻；男略强，混池主创
+    note: 每包必含；英雄侧主创优先；童帝等幼态角默认轮空
+    pool_example:  # ≤10
+      - 埼玉
+      - 杰诺斯
+      - 无证骑士
+      - 战栗的龙卷
+      - 地狱的吹雪
+      - 原子武士
+      - 邦古
+      - 饿狼
+      - 闪光的弗拉什
+      - 金属球棒
+  frieren:
+    # user 2026-08-20 回常驻（曾女美型降权）；现混男女主创
+    note: 每包必含；勿再用 deprioritize；芙莉莲/辛美尔/修塔尔克/费伦为核心
+    pool_example:  # ≤10
+      - 芙莉莲
+      - 辛美尔
+      - 修塔尔克
+      - 费伦
+      - 艾泽
+      - 海塔
+      - 扎因
+      - 尤贝尔
+      - 塞里埃
+      - 芙拉梅
+  code_geass:
+    note: 混性别强候选：鲁路修/枢木朱雀 + C.C./红月卡莲/雪莉
+  fullmetal_alchemist:
+    note: 混性别强候选：爱德华/马斯坦古 + 温莉/霍克爱/奥莉薇
+  dragon_ball:
+    note: 混性别候选：悟空/贝吉塔 + 布尔玛/18号（女池较浅）
+  evangelion:
+    note: 混性别候选；明日香/丽须明确成年再演绎
+
+# ---------------------------------------------------------------------------
+# 常驻 roster — style-alchemy / 默认 brainstorm 只用这些
+# whitelist 仍保留方案 α 全表；默认包不要抽常驻外 IP，除非用户点名
+# ---------------------------------------------------------------------------
+resident_roster:
+  status: confirmed
+  locked_at: "2026-08-20"
+  count: 11
+  default_pack_slots: 11  # user 2026-08-20: 11 槽全覆盖，每包常驻各 1
+  usage: >
+    Default Creative / style-alchemy packs = **11 templates = 11 resident IPs
+    (one each)**. Always include 胆大党 / 一拳超人 / 葬送的芙莉莲.
+    Mixed-gender named main-cast pools; ensemble key casts may list up to 10 names.
+    Do not default-insert 推子/进击/电锯/鲁鲁修等常驻外 IP unless user names them.
+  s_core_traffic:
+    - id: one_piece
+      title_zh: 海贼王
+      title_en: ONE PIECE
+    - id: naruto
+      title_zh: 火影忍者
+      title_en: NARUTO
+    - id: bleach
+      title_zh: 死神
+      title_en: BLEACH
+  a_core:
+    - id: sailor_moon
+      title_zh: 美少女战士
+      title_en: Sailor Moon
+      gender_default: female_only  # user 2026-08-21：全女性，不混男
+    - id: demon_slayer
+      title_zh: 鬼灭之刃
+      title_en: Demon Slayer
+      gender_default: girls_majority_inosuke_only_male
+      gender_mix: {male: 1, female: 7}  # 8图默认
+      note: >
+        8图默认：男仅伊之助 + 女7（忍/蜜璃核心+祢豆子/香奈乎/珠世/堕姬/彼方）；
+        一人一张。幼态成年再演绎；堕姬成人艺妓态。
+  a_supplement:
+    - id: fate
+      title_zh: Fate系列
+      title_en: Fate
+    - id: jujutsu_kaisen
+      title_zh: 咒术回战
+      title_en: Jujutsu Kaisen
+      note: 女槽用冥冥，禁用家入硝子
+    - id: sword_art_online
+      title_zh: 刀剑神域
+      title_en: Sword Art Online
+  # user 2026-08-20 adds — every future creative pack must include these IPs
+  a_added_2026_08_20:
+    - id: dandadan
+      title_zh: 胆大党
+      title_en: Dandadan
+      note: 男女双强；主创池可扩至 ~10
+    - id: one_punch_man
+      title_zh: 一拳超人
+      title_en: One Punch Man
+      note: 男略强；混池主创
+    - id: frieren
+      title_zh: 葬送的芙莉莲
+      title_en: Frieren
+      note: 用户重新纳入常驻（混男女主创）；曾因女美型降权，现作混搭主创用
 
 # ---------------------------------------------------------------------------
 # IN — whitelist (人物模板只从这些作品抽)
@@ -35,14 +301,12 @@ whitelist:
     title_zh: 鬼灭之刃
     title_en: Demon Slayer
     tier: S
+    gender_default: male_primary  # user 2026-08-19
   - id: jujutsu_kaisen
     title_zh: 咒术回战
     title_en: Jujutsu Kaisen
     tier: S
-  - id: attack_on_titan
-    title_zh: 进击的巨人
-    title_en: Attack on Titan
-    tier: S
+  # attack_on_titan moved to deprioritize_for_female_beauty (2026-07-21)
   - id: death_note
     title_zh: 死亡笔记
     title_en: Death Note
@@ -65,18 +329,18 @@ whitelist:
     title_zh: 间谍过家家
     title_en: Spy × Family
     tier: A
+  # oshi_no_ko remains deprioritize; frieren re-added to resident 2026-08-20
+  # chainsaw_man moved to deprioritize_for_female_beauty (2026-07-21)
   - id: frieren
     title_zh: 葬送的芙莉莲
     title_en: Frieren
     tier: A
-  - id: chainsaw_man
-    title_zh: 电锯人
-    title_en: Chainsaw Man
+    note: 2026-08-20 回常驻；混男女主创池
+  - id: dandadan
+    title_zh: 胆大党
+    title_en: Dandadan
     tier: A
-  - id: oshi_no_ko
-    title_zh: 我推的孩子
-    title_en: Oshi no Ko
-    tier: A
+    note: 2026-08-20 入常驻；2024–26 破圈
   - id: sword_art_online
     title_zh: 刀剑神域
     title_en: Sword Art Online
@@ -125,8 +389,44 @@ whitelist:
     title_en: Ghost in the Shell
     tier: A
 
-# count: 11 S + 15 A = 26
+# count: ~10 S + ~14 A after beauty filter (进击/电锯人 default-out)
 # removed: 我的英雄学院 (user: 辱华嫌疑风险，不进池)
+
+# ---------------------------------------------------------------------------
+# Female-beauty filter — still "famous" but default-avoid for heroine packs
+# (user: 女性形象不够美型，如进击/电锯人)
+# Only use if user explicitly requests.
+# ---------------------------------------------------------------------------
+deprioritize_for_female_beauty:
+  - id: attack_on_titan
+    title_zh: 进击的巨人
+    reason: 女性设计偏写实/战场向，美型感弱
+  - id: chainsaw_man
+    title_zh: 电锯人
+    reason: 女性形象风格分化，整体非「美少女主视觉」向
+  # frieren REMOVED from deprioritize 2026-08-20 — user re-added to resident_roster
+  - id: oshi_no_ko
+    title_zh: 我推的孩子
+    title_en: Oshi no Ko
+    tier: A
+    reason: 用户 2026-08-14：女角不够出彩/美型吸睛弱于主粮，默认炼金包不用
+  # optional further deprioritize if packs keep underperforming on beauty:
+  # - hunter_x_hunter (女角池浅且非美型主打)
+
+# Prefer for default packs = 常驻 11（与 resident_roster 一致）
+# 常驻外美型 IP（鲁鲁修/间谍/小圆/EVA…）仅用户点名或明确探索包
+prefer_for_female_beauty:
+  - one_piece
+  - naruto
+  - bleach
+  - sailor_moon
+  - demon_slayer
+  - fate
+  - jujutsu_kaisen
+  - sword_art_online
+  - dandadan
+  - one_punch_man
+  - frieren
 
 # ---------------------------------------------------------------------------
 # OUT — explicit excludes (do not use unless user names them)
@@ -169,8 +469,11 @@ blacklist_examples:
 
 rules:
   person_templates: only_whitelist_franchises
-  female_rotation: deep_within_franchise_not_only_face_1
+  cast_rotation: deep_within_franchise_main_cast_mixed_gender
   # Hit assemble: one prompt = one franchise
   one_franchise_per_template: true
-  slots_per_template: 8  # default 8 images / 8 heroines (user 2026-07-20)
+  slots_per_template: 8  # default 8 independent 9:16 images per IP template
+  named_pool_max: 10  # 群像剧主创池可达 10 人（user 2026-08-20）
+  default_pack_templates: 11  # 常驻 11 全覆盖
   adult_presentation: required_when_age_sensitive
+  gender_default: same_ip_mixed_main_cast  # 男女混搭；每组主要呈现主要角色

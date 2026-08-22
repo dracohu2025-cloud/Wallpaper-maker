@@ -1,0 +1,17 @@
+id: "2026-08-11-brainstorm-style-alchemy-r1"
+created_at: "2026-08-11T18:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+baseline_ref: "style-alchemy-playbook.md"
+hypothesis: >
+  First pack after photoreal deprioritize. Short-stack style alchemy: novel 2–5
+  medium fusions × major IP females × 8 independent 9:16. Anti-converge vs user
+  posted combos (no exact 水墨+北斋+浮世绘+极繁+宫廷剪纸; no 棉花糖+剪纸 alone).
+  4 pure minimal + 4 with optional beauty/low-angle plugins.
+slots_per_template: 8
+include_x_captions: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+templates_count: 8
+risk_flags: [ip_trademark]

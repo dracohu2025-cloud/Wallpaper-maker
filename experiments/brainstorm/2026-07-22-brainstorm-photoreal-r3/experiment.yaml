@@ -1,0 +1,19 @@
+id: "2026-07-22-brainstorm-photoreal-r3"
+created_at: "2026-07-22T20:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "photoreal-explore"
+subject_policy: "non-ip-atmosphere-beauty"
+hypothesis: >
+  Photoreal-r3: Adam narrative grab-shot (friend calls, half-finished action, clutter)
+  + hard visual signature per template (anti-generic riverside). SFW adult East-Asian
+  OC, slim long legs, no JP IP. Independent from semi-real.
+images_per_template: 4
+templates_count: 8
+include_x_captions: true
+techniques_from:
+  - research-adam-photoreal-prompts.md
+  - research-nanyuan0412-photoreal-prompts.md
+  - research-liyue-ai-photoreal-prompts.md
+risk_flags: [oc, non-ip]

@@ -1,0 +1,40 @@
+id: "2026-07-22-brainstorm-photoreal-r5"
+created_at: "2026-07-22T17:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "photoreal-life-candid"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Full photoreal life-candid pack. Anti-AI via phone camera dialect (26mm friend POV,
+  slight tilt, noise, local overexposure), environmental clutter (5+ mundane items per
+  scene), narrative hooks (caught mid-action, being called, half-complete gesture),
+  and anti-studio negatives. Life scenes NOT fashion editorial. Beauty + figure emphasis
+  via full-body/7-8 framing with long legs, mid-real skin (pores + beautiful), Korean
+  goddess face. Canon costume retained but contextualized in mundane life. No AOT/CSM.
+  Tech sources: Adam (narrative+clutter+friend-POV), Liyue (iPhone dialect+mid-real skin+
+  half-complete expression), Nanyuan (anti-studio optical loss+expression muscle formula).
+slots_per_template: 8
+canon_costume: true
+cooler_canon_styling: true
+body_block: true
+include_x_captions: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+anti_ai_techniques:
+  - phone-camera-26mm-friend-handheld-slight-tilt
+  - environmental-clutter-5plus-items
+  - narrative-hook-mid-action
+  - mixed-life-lighting-not-cinematic
+  - noise-local-overexposure-imperfect
+  - negative-anti-studio-anti-CG-anti-plastic
+beauty_emphasis:
+  - full-body-or-7-8-long-legs
+  - mid-real-skin-pores-beautiful
+  - korean-goddess-face-large-clear-eyes
+  - slim-slender-waist-long-legs
+source_research:
+  - "experiments/_meta/research-adam-photoreal-prompts.md"
+  - "experiments/_meta/research-liyue-ai-photoreal-prompts.md"
+  - "experiments/_meta/research-nanyuan0412-photoreal-prompts.md"
+templates_count: 8
+risk_flags: [ip_trademark]

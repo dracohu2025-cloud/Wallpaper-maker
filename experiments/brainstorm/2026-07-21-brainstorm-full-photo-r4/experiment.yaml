@@ -1,0 +1,13 @@
+id: "2026-07-21-brainstorm-full-photo-r4"
+created_at: "2026-07-21T21:30:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "photoreal-full"
+baseline_ref: "creative-prompts-baseline-v1"
+slots_per_template: 8
+canon_costume: true
+body_block: true
+no_assemble_phrase: true
+templates_count: 8
+risk_flags: [ip_trademark, identity_drift]

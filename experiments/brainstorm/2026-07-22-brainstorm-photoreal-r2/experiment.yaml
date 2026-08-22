@@ -1,0 +1,25 @@
+id: "2026-07-22-brainstorm-photoreal-r2"
+created_at: "2026-07-22T18:30:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "photoreal-explore"
+subject_policy: "non-ip-atmosphere-beauty"
+ip_required: false
+hypothesis: >
+  Free photoreal explore without JP anime IP. 8 atmosphere grammars × 4 OC adult
+  East-Asian beauties each. Slim long-leg SFW figure; liyue camera/skin + nanyuan
+  anti-studio/expression/low-angle techniques. Independent track from semi-real.
+images_per_template: 4
+templates_count: 8
+include_x_captions: true
+risk_flags: [oc, non-ip]
+techniques_from:
+  - research-liyue-ai-photoreal-prompts.md
+  - research-nanyuan0412-photoreal-prompts.md
+shared_hard:
+  - adult_only
+  - sfw_non_edge
+  - east_asian_beauty_default
+  - slim_long_legs
+  - photoreal_not_anime

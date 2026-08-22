@@ -1,0 +1,22 @@
+id: "2026-08-18-brainstorm-style-alchemy-r13"
+created_at: "2026-08-18T12:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  r13: resident 8 + gesture-pool random pick (vs r12 new themes/styles:
+  night harbor, sakura shrine, mirror lake, star bridge, stone-lantern spa,
+  autumn torii, fireworks alley, waterfall cloud stairs). 半写实日漫,
+  Chinese craft, SFW slender figure via pose pool.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 8
+axis: gesture-pool-new-worlds
+ip_roster: resident_roster
+style_token: 半写实日漫
+gesture_mode: random_pick_one_from_pool
+anti_convergence_vs: "2026-08-17-brainstorm-style-alchemy-r12"
+no_doujin_label: true
+clothing: concrete_cuts_on_canon
+risk_flags: [ip_trademark]

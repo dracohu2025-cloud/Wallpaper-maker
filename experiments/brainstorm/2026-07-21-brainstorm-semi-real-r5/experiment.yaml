@@ -1,0 +1,30 @@
+id: "2026-07-21-brainstorm-semi-real-r5"
+created_at: "2026-07-21T24:30:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "semi-realistic-anime"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Rotate off r4 mega-S set: semi-real + 美型 IP only (no AOT/CSM) + canon slightly cooler
+  + slim long legs. New scene media (rain glass / vanity / Aincrad light / pastel magic /
+  blue hour capital / seaside dusk / steampunk street / capsule rooftop).
+slots_per_template: 8
+canon_costume: true
+cooler_canon_styling: true
+body_block: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+anti_convergence:
+  vs_r4_ips: [one_piece, naruto, bleach, demon_slayer, jujutsu_kaisen, sailor_moon, frieren, fate]
+  vs_r4_styles: [magazine, watercolor-poster, night-editorial, cinematic, sunny-poster, stage, travel-dusk, luxury-lobby]
+franchises:
+  - spy_family
+  - oshi_no_ko
+  - sword_art_online
+  - madoka_magica
+  - code_geass
+  - evangelion
+  - fullmetal_alchemist
+  - dragon_ball
+templates_count: 8
+risk_flags: [ip_trademark]

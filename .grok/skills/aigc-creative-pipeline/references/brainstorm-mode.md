@@ -11,7 +11,7 @@
 Each brainstorm run produces:
 
 1. **Experiment id** + one-line exploration hypothesis  
-2. **4–8 short GPT-Image-2 prompt templates** (copy-paste ready)  
+2. Short GPT-Image-2 prompt templates (default alchemy **11**; single-IP 1–2 OK)  
 3. Each template is a **new combination** (avoid collapsing to last hit grammar)  
 4. **Locked vs varied genes** table (what we explore this round)  
 5. **Anti-convergence list** (styles explicitly NOT reused from recent hits)  
@@ -28,6 +28,7 @@ Keep short. User’s proven form:
 人物/主体：{IP名 + 2–4识别特征}
 人物形象须与其在原作动漫中的形象高度一致，关键发型/发色/五官气质/标志特征清晰可辨，避免换成认不出的路人脸。
 女性角色细节：韩系女神感，高亮牛奶肌，detailed skin texture & pores & moles，眼睛大而清透。
+身材：纤细苗条，大长腿，比例修长，腰肢纤细。
 构图：{composition one-liner}
 {optional 服装/约束 one line}
 ```
@@ -39,14 +40,16 @@ Rules:
 - **When the template includes people/characters, use only the global major
   franchise whitelist** (`experiments/_meta/franchise-pool.yaml`, 方案 α).
   **Highest priority: the work is a globally famous major title** — not niche
-  otaku shows, not kids-leaning (宝可梦/数码). Female names come from the
-  per-franchise cast pool (deep rotation, not only face #1).
-  **Default to female IP characters** (stronger account performance). Male
-  slots only sparingly, and only ultra-high-recognition names; avoid male-majority
-  packs unless the user asks.
-  **One franchise per template:** all 4 female slots from the **same** whitelist
-  IP (assemble grammar from hit posts). Rotate franchise across templates/packs;
-  rotate heroines within the IP (not always face #1).
+  otaku shows, not kids-leaning (宝可梦/数码).
+  **Default roster = resident 11** (OP / NARUTO / BLEACH / Sailor Moon /
+  Demon Slayer / Fate / JJK / SAO / **胆大党** / **一拳超人** / **芙莉莲**).
+  Default Creative pack = **11 templates, one per resident** (full coverage).
+  **Same-IP mixed gender + main-cast first**; **Smart: pool size = image count**
+  (8 images → 8 names, one each). Ensemble may list up to 10 when needed.
+  Exceptions: **Sailor Moon = female_only**; **Demon Slayer default** =
+  伊之助 only male + 7 females (忍/蜜璃 core + 祢豆子/香奈乎/珠世/堕姬/彼方).
+  JJK: prefer 冥冥, exclude 家入硝子. See `CURRENT-RULES.md`.
+  **One franchise per template.**
   **East Asian aesthetic (中日韩受众):** Prefer characters/reads that fit East
   Asian beauty aesthetics (东亚面孔与日韩系造型气质). Prefer IPs that already
   read East Asian; avoid Western/European-coded centers as default. Fashion/
@@ -62,9 +65,20 @@ Rules:
   `人物形象须与其在原作动漫中的形象高度一致，关键发型/发色/五官气质/标志特征清晰可辨，避免换成认不出的路人脸。`
   Also list 2–4 identity cues per character. Style/medium experiments must not
   erase recognizability.
-- **Female beauty detail (required for female slots):** Always add:
+- **Female-beauty IP filter:** Prefer 美型 franchises; **default-avoid** 进击的巨人 /
+  电锯人 / 我推的孩子 (and similar) unless user names them. **芙莉莲 is resident
+  again (2026-08-20)** — do not deprioritize. See `franchise-pool.yaml`
+  `deprioritize_for_female_beauty` / `prefer_for_female_beauty` / `resident_roster`.
+- **Canon costume + lightly cooler (required for IP people):** Keep signature
+  silhouette/colors/accessories/makeup so the character is recognizable; allow
+  **slightly cooler summer styling** (shorter hem, light off-shoulder, sheer-light
+  fabric) without edge/porn or full modern streetwear swap. Use:
+  `服装：以原作标志性服饰为基底（保留轮廓、主色与标志配件，妆容经典，一眼可认出），稍微清凉夏日写真化（略短裙/露肩/轻薄面料，领口克制）；不要现代路人装；非色情非擦边。`
+- **Female beauty + body (required for female slots):** Always add:
   `韩系女神感，高亮牛奶肌，detailed skin texture & pores & moles，眼睛大而清透。`
-  Does not replace canon cues (keep original hair/eye color and signature traits).
+  `身材：纤细苗条，大长腿，比例修长，腰肢纤细。`
+  Slim long-legged proportions are a hard user preference. Does not replace canon
+  hair/eye/outfit cues.
 
 ## Divergence engine
 

@@ -1,0 +1,19 @@
+id: "2026-07-21-brainstorm-full-photo-r3"
+created_at: "2026-07-21T20:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-21-brainstorm-full-photo-r3"
+track: "photoreal-full"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Full photoreal with HARD canon costume+makeup (user test fix), slim long-leg
+  body, 8×8 same-IP, SFW. Photo light/camera varies; outfits stay signature canon.
+slots_per_template: 8
+canon_costume: true
+body_block: true
+no_assemble_phrase: true
+templates_count: 8
+risk_flags:
+  - ip_trademark
+  - identity_drift

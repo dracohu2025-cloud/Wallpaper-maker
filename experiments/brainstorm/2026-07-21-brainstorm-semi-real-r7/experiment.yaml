@@ -1,0 +1,24 @@
+id: "2026-07-21-brainstorm-semi-real-r7"
+created_at: "2026-07-21T26:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "semi-realistic-anime"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Apply 2026-07-21 daily takeaways: ≥4/8 main-grain (OP/Naruto/DS/Bleach × magazine/
+  watercolor poster/cinematic/night editorial), ≤2 secondary beauty IPs, ≤2 scene explore.
+  Include X captions with legs/recognition hooks. No AOT/CSM. Canon cooler + body block.
+slots_per_template: 8
+canon_costume: true
+cooler_canon_styling: true
+body_block: true
+include_x_captions: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+pack_mix:
+  main_grain: 4
+  secondary: 2
+  explore: 2
+source_analysis: "experiments/_meta/2026-07-21-daily-post-analysis.md"
+templates_count: 8
+risk_flags: [ip_trademark]

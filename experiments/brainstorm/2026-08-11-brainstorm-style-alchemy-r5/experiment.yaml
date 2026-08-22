@@ -1,0 +1,18 @@
+id: "2026-08-11-brainstorm-style-alchemy-r5"
+created_at: "2026-08-11T23:30:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  r5: dual-axis alchemy with cooler-via-concrete-cuts clothing (no word 清凉),
+  no 动漫同人插画, optional 半写实日漫 in some stacks, textless, new themes/styles
+  vs r1–r4.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 8
+semi_realistic_optional: true
+no_doujin_label: true
+clothing: concrete_cuts_on_canon
+risk_flags: [ip_trademark]
+avoid_franchises: [attack_on_titan, chainsaw_man]

@@ -1,0 +1,16 @@
+id: "2026-08-11-brainstorm-style-alchemy-r4"
+created_at: "2026-08-11T22:30:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  Style alchemy r4: every recipe includes 半写实日漫 as a fusion ingredient
+  (NOT full photoreal). Dual axis theme×style, textless, major IP females 8×9:16.
+include_x_captions: true
+semi_realistic_in_style_stack: true
+full_photoreal: false
+slots_per_template: 8
+templates_count: 8
+risk_flags: [ip_trademark]
+avoid_franchises: [attack_on_titan, chainsaw_man]

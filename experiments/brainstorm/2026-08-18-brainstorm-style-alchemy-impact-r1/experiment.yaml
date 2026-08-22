@@ -1,0 +1,35 @@
+id: "2026-08-18-brainstorm-style-alchemy-impact-r1"
+created_at: "2026-08-18T18:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-impact-explore"
+hypothesis: >
+  Bold impact-explore: ≥5/8 unproven high-impact composition+medium combos;
+  proven hits (worm-eye, 强烈透视畸变, peak ink-hokusai-papercut) avoided as
+  main grammars. Mixed gender: 4 male + 4 female on resident IPs. Gesture pools.
+  半写实日漫. No 同人插画 / 清凉 keyword.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 8
+axis: impact-explore
+gender_mix: {male: 4, female: 4}
+ip_roster_subset: [one_piece, naruto, bleach, jujutsu_kaisen, sailor_moon, demon_slayer, fate, sword_art_online]
+avoid_as_main:
+  - worm-eye-giant
+  - strong-perspective-distortion-center
+  - peak-ink-hokusai-ukiyo-papercut-stack
+composition_axes:
+  - extreme-scale-palm
+  - kaleidoscope-shard-mirror
+  - negative-space-silhouette-duel
+  - topdown-implosion-ring
+  - giant-circle-crop-neon
+  - spiral-stair-dig
+  - diagonal-colorblock-slash
+  - fisheye-raindrop-refraction
+style_token: 半写实日漫
+gesture_mode: random_pick_one_from_pool
+no_doujin_label: true
+clothing: concrete_cuts_on_canon_gendered
+risk_flags: [ip_trademark]

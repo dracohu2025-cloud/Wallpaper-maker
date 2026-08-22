@@ -1,0 +1,28 @@
+id: "2026-07-21-brainstorm-semi-haute-r1"
+created_at: "2026-07-21T12:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+path: "experiments/brainstorm/2026-07-21-brainstorm-semi-haute-r1"
+track: "photoreal-semi"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  First photoreal-track pack: semi-realistic haute couture / fashion magazine
+  posters for famous JP anime IP females (hit-adjacent ~300k assemble gene).
+  8×8 same-IP; bold cool clothing; strict SFW for X (no edge/porn).
+slots_per_template: 8
+no_assemble_phrase: true
+clothing_policy: "bold cool sexy-readable; non-edge; public-platform safe"
+style_family: "semi-realistic-haute-couture"
+style_variants:
+  - studio-magazine-cover
+  - fashion-week-runway-exit
+  - tokyo-night-editorial
+  - resort-haute-summer
+  - red-carpet-gala
+  - gallery-opening-night
+  - luxury-lobby-editorial
+  - golden-hour-rooftop
+risk_flags:
+  - ip_trademark
+templates_count: 8

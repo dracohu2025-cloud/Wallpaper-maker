@@ -1,0 +1,27 @@
+id: "2026-08-17-brainstorm-style-alchemy-r11"
+created_at: "2026-08-17T18:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  r11: resident 8 + new pose set (vs r10) + Chinese craft + 半写实日漫 token
+  (not 半写实二次元). SFW slender figure via motion; no poster stance default.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 8
+axis: pose-v2-resident-8
+ip_roster: resident_roster
+style_token: 半写实日漫
+pose_types:
+  - rail-turn-wind
+  - hands-behind-back
+  - one-knee-ready
+  - spin-half-step
+  - umbrella-walk
+  - glove-adjust
+  - landing-step
+  - tiptoe-reach
+no_doujin_label: true
+clothing: concrete_cuts_on_canon
+risk_flags: [ip_trademark]

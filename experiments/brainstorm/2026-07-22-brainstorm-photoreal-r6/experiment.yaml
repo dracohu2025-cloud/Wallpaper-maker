@@ -1,0 +1,40 @@
+id: "2026-07-22-brainstorm-photoreal-r6"
+created_at: "2026-07-22T18:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "photoreal-life-candid"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Second life-candid photoreal pack. 8 new scenes avoiding r5 (konbini/market/bus-shelter/
+  laundromat/kitchen/supermarket/bookstore/rooftop). This pack: beach BBQ / ramen shop /
+  festival night market / balcony laundry / flower shop / home office / café window /
+  after-school popsicle. Same anti-AI stack (26mm friend POV, clutter, narrative hooks,
+  life lighting). Bold clothing: faithfully reproduce original costume skin exposure
+  (thighs, midriff, shoulders, collarbones) — no artificial coverage. Leg lines as
+  visual focus. Mid-real skin. No AOT/CSM. SFW.
+slots_per_template: 8
+canon_costume: true
+bold_skin_exposure: true
+body_block: true
+include_x_captions: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+anti_ai_techniques:
+  - phone-camera-26mm-friend-handheld-slight-tilt
+  - environmental-clutter-5plus-items
+  - narrative-hook-mid-action
+  - mixed-life-lighting-not-cinematic
+  - noise-local-overexposure-imperfect
+  - negative-anti-studio-anti-CG-anti-plastic
+beauty_emphasis:
+  - full-body-or-7-8-long-legs-as-visual-focus
+  - bold-skin-exposure-faithful-to-canon
+  - mid-real-skin-pores-beautiful
+  - korean-goddess-face-large-clear-eyes
+  - slim-slender-waist-long-legs-thigh-lines
+source_research:
+  - "experiments/_meta/research-adam-photoreal-prompts.md"
+  - "experiments/_meta/research-liyue-ai-photoreal-prompts.md"
+  - "experiments/_meta/research-nanyuan0412-photoreal-prompts.md"
+templates_count: 8
+risk_flags: [ip_trademark]

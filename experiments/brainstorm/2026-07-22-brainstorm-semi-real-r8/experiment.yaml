@@ -1,0 +1,28 @@
+id: "2026-07-22-brainstorm-semi-real-r8"
+created_at: "2026-07-22T15:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "semi-realistic-anime"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Continue daily-post takeaways ratio (4 main + 2 secondary + 2 explore) with ALL-NEW
+  media not in media-used.yaml. Main grain keeps OP/Naruto/DS/Bleach but shifts containers
+  to beach editorial / rooftop golden-hour / festival lanterns / neon-rain cinema.
+  Secondary rotates to Sailor Moon (planetarium) and Fate (greenhouse). Explore slot
+  tries Oshi-no-Ko concert spotlight and Code Geass rain-overpass neon bokeh.
+  All canon costume + cooler + legs block. No AOT/CSM.
+slots_per_template: 8
+canon_costume: true
+cooler_canon_styling: true
+body_block: true
+include_x_captions: true
+avoid_franchises: [attack_on_titan, chainsaw_man]
+pack_mix:
+  main_grain: 4
+  secondary: 2
+  explore: 2
+new_media_count: 8
+source_analysis: "experiments/_meta/takeaways-log.md"
+templates_count: 8
+risk_flags: [ip_trademark]

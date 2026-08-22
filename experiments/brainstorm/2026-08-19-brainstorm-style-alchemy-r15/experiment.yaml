@@ -1,0 +1,20 @@
+id: "2026-08-19-brainstorm-style-alchemy-r15"
+created_at: "2026-08-19T14:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  r15: same-IP mixed gender named pools (boys+girls together). Demon Slayer
+  mix with boys slightly more names. Gender-aware clothing lines. Gesture pools.
+  Replaces r14 girls-heavy mistake.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 8
+axis: same-ip-mixed-gender-key-cast
+gender_mode: mixed_within_franchise
+demon_slayer: mixed_boys_primary
+gesture_mode: random_pick_one_from_pool
+style_token: 半写实日漫
+no_doujin_label: true
+risk_flags: [ip_trademark]

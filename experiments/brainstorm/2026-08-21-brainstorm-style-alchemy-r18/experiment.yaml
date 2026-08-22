@@ -1,0 +1,25 @@
+id: "2026-08-21-brainstorm-style-alchemy-r18"
+created_at: "2026-08-21T12:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "style-alchemy-anime"
+hypothesis: >
+  r18: first full-coverage Creative pack on resident roster 11
+  (adds 胆大党 / 一拳超人 / 葬送的芙莉莲). Same-IP mixed-gender main-cast
+  pools (≤10 names); Demon Slayer includes 祢豆子/香奈乎 with explicit
+  adult re-presentation; JJK uses 冥冥 not 硝子. New themes/styles vs r17.
+  Gesture pools + 半写实日漫. Caption: cast～ / boys & girls～.
+include_x_captions: true
+slots_per_template: 8
+templates_count: 11
+default_pack_slots: 11
+axis: resident-11-full-coverage
+gender_mode: mixed_within_franchise
+gesture_mode: random_pick_one_from_pool
+style_token: 半写实日漫
+named_pool_max: 10
+anti_convergence_vs: "2026-08-20-brainstorm-style-alchemy-r17"
+no_doujin_label: true
+risk_flags: [ip_trademark]
+resident_adds_2026_08_20: [dandadan, one_punch_man, frieren]

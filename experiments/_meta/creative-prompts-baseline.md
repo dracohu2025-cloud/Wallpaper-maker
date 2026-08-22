@@ -2,15 +2,17 @@
 
 | Field | Value |
 |-------|--------|
-| **Status** | `BASELINE` (frozen reference) |
+| **Status** | `BASELINE` (frozen historical reference) |
 | **Frozen at** | 2026-07-21 |
 | **Canonical pack** | `experiments/brainstorm/2026-07-20-brainstorm-assemble-r25/` |
 | **Provider** | ChatGPT · **GPT-Image-2** |
 | **Spec docs** | `prompt_guide.md`, `user-preferences.md`, `franchise-pool.yaml` |
 
-> This baseline is the agreed “good enough / current product shape” for  
-> brainstorm prompt packs. Later packs may innovate, but regressions against  
-> these rules should be intentional and documented.
+> **2026-08-22：** 日常写作请以 [`CURRENT-RULES.md`](CURRENT-RULES.md) 为准。  
+> 本文件保留 07-21 冻结形状（8×8 同作女角 assemble）。现行主粮已演进为：  
+> **风格炼金 · 常驻 11 · 同作混搭（美战全女 / 鬼灭 伊之助+女7）· pool≈张数**。
+
+---
 
 ---
 
@@ -49,10 +51,13 @@ A conforming creative-prompt pack delivers:
 
 1. **Canon likeness lock**  
    `人物形象须与其在原作动漫中的形象高度一致，关键发型/发色/五官气质/标志特征清晰可辨，避免换成认不出的路人脸。`
-2. **Female beauty block**  
-   `女性角色细节：韩系女神感，高亮牛奶肌，detailed skin texture & pores & moles，眼睛大而清透。`
-3. Per character: **2–4 identity cues**.
-4. Constraints: no national-flag / rising-sun symbolism; props hand/hip; no long readable text.
+2. **Female beauty + body block**  
+   `女性角色细节：韩系女神感，高亮牛奶肌，detailed skin texture & pores & moles，眼睛大而清透。`  
+   `身材：纤细苗条，大长腿，比例修长，腰肢纤细。`  
+3. **Canon costume + makeup (hard for photoreal):** signature outfit silhouette,
+   colors, accessories, and classic makeup — not generic modern fashion.
+4. Per character: **2–4 identity cues** including outfit markers.
+5. Constraints: no national-flag / rising-sun symbolism; props hand/hip; no long readable text; clothing SFW.
 
 ### 2.4 Style / medium exploration
 

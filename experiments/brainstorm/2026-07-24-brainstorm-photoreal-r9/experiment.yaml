@@ -1,0 +1,50 @@
+id: brainstorm-photoreal-r9
+date: "2026-07-24"
+track: photoreal
+status: draft
+ratio: "9:16"
+style: photorealistic-candid-phone-photo
+template_count: 8
+slots_per_template: 8
+
+mix:
+  main_grain:
+    - jujutsu_kaisen
+    - sailor_moon
+    - frieren
+    - fate
+  secondary_beauty:
+    - demon_slayer
+    - dragon_ball
+  explore:
+    - oc_amusement_park   # 写实轨主体放开：非 IP 氛围美型
+    - oc_drugstore        # 写实轨主体放开：非 IP 氛围美型
+
+media:
+  - cat-cafe-afternoon
+  - weekend-flower-market
+  - furniture-showroom-wandering
+  - seaside-boardwalk-sunset
+  - ktv-box-night-singing
+  - bakery-dessert-shop
+  - amusement-park-dusk-ferris-wheel
+  - drugstore-cosmetics-counter
+
+anti_convergence:
+  new_media_count: 8
+  overlap_with_media_used_yaml: 0
+  overlap_with_r7_r8_media: 0
+  ip_rotation: avoid_r8_main_pool (one_piece/naruto/bleach/tokyo_ghoul/hxh/opm/jojo 本轮不进主粮)
+
+carried_forward:
+  - east_asian_beauty_section_5_points
+  - camera_position_constraint_no_behind_no_upskirt
+  - garment_cut_description_replaces_expose_X_tags
+  - narrative_hook_mandatory_per_image
+  - clutter_5plus_per_image
+  - canon_costume_silhouette_lock
+
+new_this_round:
+  - oc_explore_slots_return (per 2026-07-22 晚 track policy: photoreal 不强制 IP)
+  - ktv_box_first_use
+  - cat_cafe_first_use

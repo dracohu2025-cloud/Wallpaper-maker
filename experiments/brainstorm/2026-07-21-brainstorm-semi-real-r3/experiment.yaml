@@ -1,0 +1,16 @@
+id: "2026-07-21-brainstorm-semi-real-r3"
+created_at: "2026-07-21T23:00:00+08:00"
+mode: "prompt-brainstorm"
+provider_target: "gpt-image-2"
+status: "delivered"
+track: "semi-realistic-anime"
+baseline_ref: "creative-prompts-baseline-v1"
+hypothesis: >
+  Semi-real sweet spot + canon costume with slightly cooler summer styling
+  (keep silhouette/colors/accessories, light 清凉写真化). Slim long legs. 8×8.
+slots_per_template: 8
+canon_costume: true
+cooler_canon_styling: true
+body_block: true
+templates_count: 8
+risk_flags: [ip_trademark]

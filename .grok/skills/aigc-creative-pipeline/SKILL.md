@@ -31,7 +31,7 @@ Load **`references/brainstorm-mode.md`** for the full protocol.
 ### One brainstorm delivery (done when)
 
 - [ ] `experiments/YYYY-MM-DD-<slug>/experiment.yaml`  
-- [ ] `templates/01….txt` … (typically **6–8** templates)  
+- [ ] `templates/01….txt` … (default Creative/alchemy = **11**; single-IP OK)  
 - [ ] `DELIVERY.md` with all templates + ChatGPT usage notes  
 - [ ] Full templates pasted **in chat** (user can copy without opening files)  
 - [ ] Clear **anti-convergence** (what we refuse to repeat this round)  
@@ -63,17 +63,18 @@ Do **not** default to Imagine generation.
    (「生成N张独立图，不要拼接」).  
 10. **Adult people only** when depicting persons; non-sexualized default.  
     **Prefer famous Japanese anime IP characters** whenever a template has people
-    (any strong-recognition 日本动漫 IP — **not** limited to NARUTO/OP/BLEACH).
-    **Prefer female IP casts** (better post data); male only as a small minority
-    of ultra-popular names unless user requests otherwise.
-    **Prefer East Asian aesthetic reads** for CJK fanbase (东亚面孔/日韩系造型;
-    avoid Western-coded defaults). Not generic OCs by default. OCs only if user
-    asks or axis is non-IP. Label `ip_trademark` on IP packs.
+    — default **resident roster 11** in `franchise-pool.yaml` (includes
+    **胆大党 / 一拳超人 / 葬送的芙莉莲**; every Creative pack covers all 11).
+    **Same-IP mixed gender + main-cast priority**; **pool size ≈ image count**.
+    Exceptions: Sailor Moon female-only; Demon Slayer default = Inosuke + 7
+    females (see `CURRENT-RULES.md`). Clothing gender-aware. East Asian aesthetic
+    default. No generic OCs unless asked. Label `ip_trademark` on IP packs.
     **Canon likeness lock:** every named IP person template must say the character
     must match their look in the original anime (发型/发色/五官气质/标志特征可辨),
     not a generic face with only the name attached.
     **Female beauty detail:** for female slots, include
-    `韩系女神感，高亮牛奶肌，detailed skin texture & pores & moles，眼睛大而清透`
+    `韩系女神感，高亮牛奶肌，detailed skin texture & pores & moles，眼睛大而清透` +
+    `身材：纤细苗条，大长腿，比例修长，腰肢纤细`
     without overriding canon hair/eye color or signature traits.
 11. **No national-flag red sun / rising-sun symbolism.**  
 12. **Props systematic:** hand/hip or omit — never floating chest stickers.  
@@ -112,8 +113,8 @@ experiments/
    `experiments/_meta/anti-convergence-recent.yaml` if present.  
 2. Choose **exploration axis** (style / IP / world / photoreal / clothing / …).  
 3. Write `experiment.yaml`: hypothesis, locked, varied, anti_convergence.  
-4. Draft **6–8** short GPT-Image-2 templates spanning the axis
-   (or 4 for a tight assemble with one style + 4 subjects).  
+4. Draft templates spanning the axis — **default Creative/alchemy = 11**
+   (one per resident IP). Tight assemble may still be 4–8 if user asks.  
 
 ### 2. Write files + chat
 
